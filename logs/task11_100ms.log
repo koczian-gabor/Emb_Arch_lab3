@@ -1,0 +1,78 @@
+>> serial monitor on /dev/ttyACM0 â€” probe UART bridge (CMSIS-DAP firmware on PID 0009)
+   what happens: the program's printf goes out of UART0 (GP0/GP1) to the probe bridge and/or the Pico's own USB-CDC; this reads the port named above ('picolab monitor usb' for USB-CDC-only firmware)
+   (no output? the program needs pico_enable_stdio_uart(<name> 1); with a separate
+    Debug Probe, also wire GP0->probe RX / GP1->probe TX / GND;
+    USB-CDC needs the Pico's own USB cable in the PC. Ctrl-C to quit.)
+$ picolab/serial-term.sh /dev/ttyACM0 115200     # = stty -F /dev/ttyACM0 115200 raw -echo; cat /dev/ttyACM0   (or: picocom -b 115200 /dev/ttyACM0)
+connected to /dev/ttyACM0 @ 115200  (type + Enter to send, Ctrl-C to quit)
+)¯HøGate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11868 | Measured: 118680.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11868 | Measured: 118680.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11868 | Measured: 118680.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11868 | Measured: 118680.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11868 | Measured: 118680.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11868 | Measured: 118680.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz
+Gate: 100 ms | Edges: 11867 | Measured: 118670.000 Hz | Resolution: +/- 10.0 Hz

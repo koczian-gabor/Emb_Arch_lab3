@@ -2,41 +2,34 @@
 #include <stdio.h>
 #include "pico/stdlib.h"
 #include "hardware/pwm.h"
+#include "pico/time.h"
 
 #define LOOP_PWM_PIN 16        // generator -> jumper -> GP28
 #define COUNT_PIN    28        // GP28, digital input with rising-edge IRQ
 #define N_PERIODS    1         // one period per reading: the single-period case
+#define GATE_TIME_MS 1000
 
-static volatile uint64_t t_first = 0, t_last = 0;
+//static volatile uint64_t t_first = 0, t_last = 0;
+static volatile uint32_t measured_edges = 0;
 static volatile uint32_t edges   = 0;
 static volatile bool     ready   = false;
 
 static void edge_isr(uint gpio, uint32_t events) {
-    if (ready) return;  // Freeze the completed timestamp window until main re-arms.
-    // TODO (4): timestamp this rising edge with time_us_64().
-    //   On the very first edge (edges == 0) store t_first; on every edge
-    //   store t_last. Increment edges. When edges reaches N_PERIODS + 1
-    //   (N_PERIODS full periods between first and last edge), set ready.
-    //#error "TODO (4) remains: record the edge timestamps and set ready after N_PERIODS + 1 edges"
-    uint64_t now = time_us_64();
-
-    if (edges == 0) {
-        t_first = now;
-    }
-
-    t_last = now;
     edges++;
-
-    if (edges >= N_PERIODS + 1) {
-        ready = true;
-    }
 }
 
+static bool gate_callback(repeating_timer_t *rt) {
+    measured_edges = edges;
+    edges = 0;
+    ready = true;
+
+    return true;
+}
 
 int main(void) {
     stdio_init_all();
     sleep_ms(2000);
-    printf("=== Lab 4 step 4: period-method frequency counter ===\n");
+    printf("=== TASK 11: GATE METHOD FREQUENCY COUNTER ===\n");
 
     // --- generator: reuse the section 7 setup, duty fixed at 50% ---
     gpio_set_function(LOOP_PWM_PIN, GPIO_FUNC_PWM);
@@ -54,24 +47,30 @@ int main(void) {
                                        true, &edge_isr);
 
     uint64_t next_print = 0;
+    repeating_timer_t gate_timer;
+
+    add_repeating_timer_ms(
+        -GATE_TIME_MS,
+        gate_callback,
+        NULL,
+        &gate_timer
+    );
+
     while (true) {
-        // Print a few lines per second. Each line is one fresh measurement, so
-        // consecutive lines show the reading's spread instead of averaging it away.
-        if (ready && time_us_64() >= next_print) {
-            // TODO (5): N_PERIODS full periods span (t_last - t_first) µs.
-            //   Frequency in Hz = N_PERIODS / (elapsed_seconds).
-            //#error "TODO (5) remains: compute f_hz from N_PERIODS and the first and last timestamps"
-            uint64_t elapsed_us = t_last - t_first;
+        if (ready) {
+            uint32_t count = measured_edges;
 
-            double f_hz = (double)N_PERIODS * 1000000.0 / (double)elapsed_us;
+            double f_hz = (double)count * 1000.0 / GATE_TIME_MS;
 
-            printf("Measured: %.3f Hz over %u periods (%.0f us)\n",
-                   f_hz, (unsigned)N_PERIODS,
-                   (double)(t_last - t_first));
-            next_print = time_us_64() + 100000;   // 10 lines per second
-            // re-arm for the next batch
-            edges = 0; ready = false;
+            printf("Gate: %d ms | Edges: %u | Measured: %.3f Hz | Resolution: +/- %.1f Hz\n",
+                GATE_TIME_MS,
+                count,
+                f_hz,
+                1000.0 / GATE_TIME_MS);
+
+            ready = false;
         }
+
         tight_loop_contents();
     }
 }
