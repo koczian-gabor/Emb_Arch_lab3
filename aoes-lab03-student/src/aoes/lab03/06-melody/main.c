@@ -21,7 +21,7 @@ static const note_t melody[] = {
 static volatile int note_index = -1;    // written by ISR, read by main
 
 static float midi_to_freq(uint8_t n) {
-    return 440.0f * powf(2.0f, (n - 69) / 12.0f);
+    return 2.0f * 440.0f * powf(2.0f, (n - 69) / 12.0f);
 }
 
 // Same helper as in Section 5, silent version (no printf — it runs in an ISR)
@@ -38,8 +38,8 @@ static void set_tone(uint pin, float freq, float duty) {
     // TODO (1): compute wrap so the slice runs at `freq`.
     //   Recall f_pwm = f_sys / (div * (wrap + 1)), so solve for wrap.
     //   Use the same -1 integer truncation as your baseline helper.
-#error "TODO (1) remains: compute wrap from f_sys, div and freq"
-    uint32_t wrap = 0;
+    uint32_t wrap = (uint32_t)(f_sys / (div * freq)) - 1;
+    //uint32_t wrap = 0;
 
     pwm_set_clkdiv_int_frac(slice, div, 0);
     pwm_set_wrap(slice, (uint16_t)wrap);
@@ -55,7 +55,7 @@ static bool next_note_cb(struct repeating_timer *t) {
 
     // TODO (2): advance i to the next note, wrapping back to 0 at the end
     //   of the melody so the tune loops forever.
-#error "TODO (2) remains: advance i and wrap it at MELODY_LEN"
+//#error "TODO (2) remains: advance i and wrap it at MELODY_LEN"
     // i = ...
 
     return true;                               // keep the timer repeating

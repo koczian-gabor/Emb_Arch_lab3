@@ -1,0 +1,2 @@
+/home/embedded/Emb_Arch_lab3/aoes-lab03-student/src/aoes/lab03/06-melody/build/_deps/picotool-build/enc_bootloader_mbedtls/CMakeFiles/edit_cache.dir
+/home/embedded/Emb_Arch_lab3/aoes-lab03-student/src/aoes/lab03/06-melody/build/_deps/picotool-build/enc_bootloader_mbedtls/CMakeFiles/rebuild_cache.dir
