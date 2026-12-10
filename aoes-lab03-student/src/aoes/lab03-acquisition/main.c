@@ -12,7 +12,7 @@
 #define BLOCKS_PER_REPORT 100u
 #define SAMPLE_RATE_HZ 50000u
 #ifndef PROCESS_REPEATS
-#define PROCESS_REPEATS 1u
+#define PROCESS_REPEATS 64u
 #endif
 #ifndef CAPTURE_GAP_US
 #define CAPTURE_GAP_US 0u

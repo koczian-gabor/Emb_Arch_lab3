@@ -1,0 +1,39 @@
+>> serial monitor on /dev/ttyACM0 — probe UART bridge (CMSIS-DAP firmware on PID 0009)
+   what happens: the program's printf goes out of UART0 (GP0/GP1) to the probe bridge and/or the Pico's own USB-CDC; this reads the port named above ('picolab monitor usb' for USB-CDC-only firmware)
+   (no output? the program needs pico_enable_stdio_uart(<name> 1); with a separate
+    Debug Probe, also wire GP0->probe RX / GP1->probe TX / GND;
+    USB-CDC needs the Pico's own USB cable in the PC. Ctrl-C to quit.)
+$ picolab/serial-term.sh /dev/ttyACM0 115200     # = stty -F /dev/ttyACM0 115200 raw -echo; cat /dev/ttyACM0   (or: picocom -b 115200 /dev/ttyACM0)
+connected to /dev/ttyACM0 @ 115200  (type + Enter to send, Ctrl-C to quit)
+blocks=100 capture_us=511298 process_us=2700 batch_us=613999 retained_sps=41693.9 conversion_errors=0 checksum=480
+blocks=100 capture_us=511292 process_us=2700 batch_us=613993 retained_sps=41694.3 conversion_errors=0 checksum=4045
+blocks=100 capture_us=511294 process_us=2700 batch_us=613994 retained_sps=41694.2 conversion_errors=0 checksum=4070
+blocks=100 capture_us=511295 process_us=2700 batch_us=613995 retained_sps=41694.2 conversion_errors=0 checksum=3670
+blocks=100 capture_us=511295 process_us=2700 batch_us=613995 retained_sps=41694.2 conversion_errors=0 checksum=3962
+blocks=100 capture_us=511295 process_us=2700 batch_us=613995 retained_sps=41694.2 conversion_errors=0 checksum=3707
+blocks=100 capture_us=511295 process_us=2700 batch_us=613995 retained_sps=41694.2 conversion_errors=0 checksum=4065
+blocks=100 capture_us=511295 process_us=2700 batch_us=613995 retained_sps=41694.2 conversion_errors=0 checksum=489
+blocks=100 capture_us=511302 process_us=2700 batch_us=614002 retained_sps=41693.7 conversion_errors=0 checksum=3875
+blocks=100 capture_us=511295 process_us=2700 batch_us=613995 retained_sps=41694.2 conversion_errors=0 checksum=3793
+blocks=100 capture_us=511295 process_us=2700 batch_us=613995 retained_sps=41694.2 conversion_errors=0 checksum=151
+blocks=100 capture_us=511302 process_us=2700 batch_us=614002 retained_sps=41693.7 conversion_errors=0 checksum=3668
+blocks=100 capture_us=511295 process_us=2700 batch_us=613995 retained_sps=41694.2 conversion_errors=0 checksum=109
+blocks=100 capture_us=511302 process_us=2700 batch_us=614002 retained_sps=41693.7 conversion_errors=0 checksum=164
+blocks=100 capture_us=511303 process_us=2700 batch_us=614003 retained_sps=41693.6 conversion_errors=0 checksum=274
+blocks=100 capture_us=511302 process_us=2700 batch_us=614002 retained_sps=41693.7 conversion_errors=0 checksum=4028
+blocks=100 capture_us=511295 process_us=2700 batch_us=613995 retained_sps=41694.2 conversion_errors=0 checksum=41
+blocks=100 capture_us=511310 process_us=2700 batch_us=614010 retained_sps=41693.1 conversion_errors=0 checksum=425
+blocks=100 capture_us=511302 process_us=2700 batch_us=614002 retained_sps=41693.7 conversion_errors=0 checksum=438
+blocks=100 capture_us=511302 process_us=2700 batch_us=614002 retained_sps=41693.7 conversion_errors=0 checksum=175
+blocks=100 capture_us=511302 process_us=2700 batch_us=614002 retained_sps=41693.7 conversion_errors=0 checksum=4010
+blocks=100 capture_us=511295 process_us=2700 batch_us=613995 retained_sps=41694.2 conversion_errors=0 checksum=3690
+blocks=100 capture_us=511295 process_us=2700 batch_us=613995 retained_sps=41694.2 conversion_errors=0 checksum=58
+blocks=100 capture_us=511309 process_us=2700 batch_us=614009 retained_sps=41693.2 conversion_errors=0 checksum=3646
+blocks=100 capture_us=511295 process_us=2700 batch_us=613995 retained_sps=41694.2 conversion_errors=0 checksum=54
+blocks=100 capture_us=511310 process_us=2700 batch_us=614010 retained_sps=41693.1 conversion_errors=0 checksum=123
+blocks=100 capture_us=511302 process_us=2700 batch_us=614002 retained_sps=41693.7 conversion_errors=0 checksum=459
+blocks=100 capture_us=511302 process_us=2700 batch_us=614002 retained_sps=41693.7 conversion_errors=0 checksum=3631
+blocks=100 capture_us=511295 process_us=2700 batch_us=613995 retained_sps=41694.2 conversion_errors=0 checksum=433
+blocks=100 capture_us=511302 process_us=2700 batch_us=614002 retained_sps=41693.7 conversion_errors=0 checksum=3791
+blocks=100 capture_us=511295 process_us=2700 batch_us=613995 retained_sps=41694.2 conversion_errors=0 checksum=255
+blocks=100 capture_us=511302 process_us=2700 batch_us=614002 retained_sps=41693.7 conversion_errors=0 checksum=64

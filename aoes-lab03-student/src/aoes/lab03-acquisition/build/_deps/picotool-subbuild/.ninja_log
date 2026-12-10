@@ -1,0 +1,21 @@
+# ninja log v5
+1	22	1796901487326740445	picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-mkdir	d1fa18294f20cea4
+1	22	1796901487326740445	/home/embedded/Emb_Arch_lab3/aoes-lab03-student/src/aoes/lab03-acquisition/build/_deps/picotool-subbuild/picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-mkdir	d1fa18294f20cea4
+23	1038	1796901488342746193	picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-download	ba24879132fbe73c
+23	1038	1796901488342746193	/home/embedded/Emb_Arch_lab3/aoes-lab03-student/src/aoes/lab03-acquisition/build/_deps/picotool-subbuild/picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-download	ba24879132fbe73c
+1038	1062	0	picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-update	d419e46a011272e
+1038	1062	0	/home/embedded/Emb_Arch_lab3/aoes-lab03-student/src/aoes/lab03-acquisition/build/_deps/picotool-subbuild/picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-update	d419e46a011272e
+1062	1083	1796901488387746448	picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-patch	adafb232a9697672
+1062	1083	1796901488387746448	/home/embedded/Emb_Arch_lab3/aoes-lab03-student/src/aoes/lab03-acquisition/build/_deps/picotool-subbuild/picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-patch	adafb232a9697672
+1083	1101	1796901488405746550	picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-configure	bf1fb397ae6dd5bb
+1083	1101	1796901488405746550	/home/embedded/Emb_Arch_lab3/aoes-lab03-student/src/aoes/lab03-acquisition/build/_deps/picotool-subbuild/picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-configure	bf1fb397ae6dd5bb
+1101	1119	1796901488423746651	picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-build	51a3dd6c7ab7c357
+1101	1119	1796901488423746651	/home/embedded/Emb_Arch_lab3/aoes-lab03-student/src/aoes/lab03-acquisition/build/_deps/picotool-subbuild/picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-build	51a3dd6c7ab7c357
+1119	1141	1796901488445746776	picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-install	c87b8f5e54976d85
+1119	1141	1796901488445746776	/home/embedded/Emb_Arch_lab3/aoes-lab03-student/src/aoes/lab03-acquisition/build/_deps/picotool-subbuild/picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-install	c87b8f5e54976d85
+1141	1161	1796901488465746889	picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-test	fcf0509c96ea1812
+1141	1161	1796901488465746889	/home/embedded/Emb_Arch_lab3/aoes-lab03-student/src/aoes/lab03-acquisition/build/_deps/picotool-subbuild/picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-test	fcf0509c96ea1812
+1161	1189	1796901488493747048	CMakeFiles/picotool-populate-complete	39749988426bbe44
+1161	1189	1796901488493747048	picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-done	39749988426bbe44
+1161	1189	1796901488493747048	/home/embedded/Emb_Arch_lab3/aoes-lab03-student/src/aoes/lab03-acquisition/build/_deps/picotool-subbuild/CMakeFiles/picotool-populate-complete	39749988426bbe44
+1161	1189	1796901488493747048	/home/embedded/Emb_Arch_lab3/aoes-lab03-student/src/aoes/lab03-acquisition/build/_deps/picotool-subbuild/picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-done	39749988426bbe44
