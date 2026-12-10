@@ -55,9 +55,75 @@ static void rest_minmax(void) {
 // n codes in b, then a text histogram of the codes. Scale every bar so the
 // tallest bucket is 40 characters. See the Task 2 hint in the manual.
 static void print_stats(const char *tag, const uint16_t *b, int n) {
-#error "TODO A remains: compute and print the statistics, then a scaled histogram"
+
+    double sum = 0.0;
+    double mean, variance = 0.0, sigma;
+
+    uint16_t min = 4095;
+    uint16_t max = 0;
+
+    // Calculate mean, minimum and maximum
+    for (int i = 0; i < n; i++) {
+        sum += b[i];
+
+        if (b[i] < min) min = b[i];
+        if (b[i] > max) max = b[i];
+    }
+
+    mean = sum / n;
+
+    // Calculate standard deviation
+    for (int i = 0; i < n; i++) {
+        double diff = b[i] - mean;
+        variance += diff * diff;
+    }
+
+    variance /= n;
+    sigma = sqrt(variance);
+
+    printf("\n=== %s ===\n", tag);
+    printf("Mean:       %.2f\n", mean);
+    printf("Sigma:      %.2f\n", sigma);
+    printf("Min:        %u\n", min);
+    printf("Max:        %u\n", max);
+    printf("Peak-to-peak: %u\n", max - min);
+
+    // Histogram
+    #define BINS 21
+    int histogram[BINS] = {0};
+
+    for (int i = 0; i < n; i++) {
+        int bin = (int)((double)(b[i] - min) * BINS /
+                        ((double)max - min + 1));
+
+        if (bin >= BINS) bin = BINS - 1;
+        histogram[bin]++;
+    }
+
+    int largest = 0;
+
+    for (int i = 0; i < BINS; i++) {
+        if (histogram[i] > largest)
+            largest = histogram[i];
+    }
+
+    printf("\nHistogram:\n");
+
+    for (int i = 0; i < BINS; i++) {
+        int bar = largest > 0 ?
+                  histogram[i] * 40 / largest : 0;
+
+        printf("%4d | ", i);
+
+        for (int j = 0; j < bar; j++) {
+            printf("#");
+        }
+
+        printf(" (%d)\n", histogram[i]);
+    }
 }
 
+/*
 // TODO B (Task 4): fill dst with count non-overlapping means of n raw X samples.
 // Take one raw sample per millisecond, using pace(). Return the elapsed time in µs.
 static uint64_t average_blocks(int n, uint16_t *dst, int count) {
@@ -69,6 +135,7 @@ static uint64_t average_blocks(int n, uint16_t *dst, int count) {
 static void ema(const uint16_t *x, uint16_t *y, int n, float alpha) {
 #error "TODO C remains: implement the recursive first-order filter"
 }
+*/
 
 int main(void) {
     stdio_init_all();
@@ -91,6 +158,7 @@ int main(void) {
     print_stats("X raw", raw_x, N_RAW);
     print_stats("Y raw", raw_y, N_RAW);
 
+    /*
     // Task 4: averaging factors. Each arm prints its own statistics and rate.
     int factors[3] = {1, 16, 64};
     for (int a = 0; a < 3; a++) {
@@ -101,12 +169,15 @@ int main(void) {
         printf("   %dx rate = %.1f output samples/s (%d outputs in %.3f s)\n",
                factors[a], N_OUT * 1e6 / us, N_OUT, us / 1e6);
     }
+    */
 
+    /*
     // Task 7: first-order filter on the X capture, after the warm-up.
     ema(raw_x, filtered, N_RAW, 1.0f / 8.0f);
     print_stats("alpha=1/8 after 40-sample warm-up", filtered + 40, N_RAW - 40);
     ema(raw_x, filtered, N_RAW, 1.0f / 32.0f);
     print_stats("alpha=1/32 after 160-sample warm-up", filtered + 160, N_RAW - 160);
+    */
 
     printf("done\n");
     while (true) tight_loop_contents();

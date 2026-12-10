@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/home/embedded/Emb_Arch_lab3/aoes-lab03-student/src/aoes/lab03/04-noise/build/pico-sdk/src/rp2350/boot_stage2/CMakeFiles/picotoolBuild"
+		},
+		{
+			"file" : "/home/embedded/Emb_Arch_lab3/aoes-lab03-student/src/aoes/lab03/04-noise/build/pico-sdk/src/rp2350/boot_stage2/CMakeFiles/picotoolBuild.rule"
+		},
+		{
+			"file" : "/home/embedded/Emb_Arch_lab3/aoes-lab03-student/src/aoes/lab03/04-noise/build/pico-sdk/src/rp2350/boot_stage2/CMakeFiles/picotoolBuild-complete.rule"
+		},
+		{
+			"file" : "/home/embedded/Emb_Arch_lab3/aoes-lab03-student/src/aoes/lab03/04-noise/build/pico-sdk/src/rp2350/boot_stage2/picotool/src/picotoolBuild-stamp/picotoolBuild-build.rule"
+		},
+		{
+			"file" : "/home/embedded/Emb_Arch_lab3/aoes-lab03-student/src/aoes/lab03/04-noise/build/pico-sdk/src/rp2350/boot_stage2/picotool/src/picotoolBuild-stamp/picotoolBuild-configure.rule"
+		},
+		{
+			"file" : "/home/embedded/Emb_Arch_lab3/aoes-lab03-student/src/aoes/lab03/04-noise/build/pico-sdk/src/rp2350/boot_stage2/picotool/src/picotoolBuild-stamp/picotoolBuild-download.rule"
+		},
+		{
+			"file" : "/home/embedded/Emb_Arch_lab3/aoes-lab03-student/src/aoes/lab03/04-noise/build/pico-sdk/src/rp2350/boot_stage2/picotool/src/picotoolBuild-stamp/picotoolBuild-install.rule"
+		},
+		{
+			"file" : "/home/embedded/Emb_Arch_lab3/aoes-lab03-student/src/aoes/lab03/04-noise/build/pico-sdk/src/rp2350/boot_stage2/picotool/src/picotoolBuild-stamp/picotoolBuild-mkdir.rule"
+		},
+		{
+			"file" : "/home/embedded/Emb_Arch_lab3/aoes-lab03-student/src/aoes/lab03/04-noise/build/pico-sdk/src/rp2350/boot_stage2/picotool/src/picotoolBuild-stamp/picotoolBuild-patch.rule"
+		},
+		{
+			"file" : "/home/embedded/Emb_Arch_lab3/aoes-lab03-student/src/aoes/lab03/04-noise/build/pico-sdk/src/rp2350/boot_stage2/picotool/src/picotoolBuild-stamp/picotoolBuild-test.rule"
+		},
+		{
+			"file" : "/home/embedded/Emb_Arch_lab3/aoes-lab03-student/src/aoes/lab03/04-noise/build/pico-sdk/src/rp2350/boot_stage2/picotool/src/picotoolBuild-stamp/picotoolBuild-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"picotoolBuild"
+		],
+		"name" : "picotoolBuild"
+	}
+}
