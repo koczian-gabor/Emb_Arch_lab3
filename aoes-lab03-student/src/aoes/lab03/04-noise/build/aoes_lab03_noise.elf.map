@@ -1136,28 +1136,12 @@ Discarded input sections
                 0x00000000        0xc CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.o
  .text.__wrap_sin_cos
                 0x00000000      0x434 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.o
- .text.dpack    0x00000000       0x58 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.o
  .text.dreduce  0x00000000       0x7a CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.o
- .text.exptab   0x00000000      0x1fc CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.o
  .text.__wrap_exp
                 0x00000000      0x148 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.o
- .text.__wrap_log
-                0x00000000      0x358 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.o
  .text.trigtab  0x00000000      0x200 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.o
  .text.__wrap_atan2
                 0x00000000      0x320 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.o
- .debug_line    0x00000000      0x4a8 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.o
- .debug_line_str
-                0x00000000       0x92 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.o
- .debug_info    0x00000000       0x23 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.o
- .debug_abbrev  0x00000000       0x12 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.o
- .debug_aranges
-                0x00000000       0x58 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.o
- .debug_str     0x00000000       0x9e CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.o
- .debug_rnglists
-                0x00000000       0x41 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.o
- .ARM.attributes
-                0x00000000       0x28 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.o
  .text          0x00000000        0x0 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_conv_m33.S.o
  .data          0x00000000        0x0 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_conv_m33.S.o
  .bss           0x00000000        0x0 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_conv_m33.S.o
@@ -2630,7 +2614,7 @@ END GROUP
 .flash_begin    0x10000000        0x0
                 0x10000000                        __flash_binary_start = .
 
-.text           0x10000000     0x3820
+.text           0x10000000     0x3e40
                 0x10000000                        __logical_binary_start = .
  *(.vectors)
  .vectors       0x10000000      0x124 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_crt0/crt0.S.o
@@ -2721,281 +2705,290 @@ END GROUP
  .text.adc_gpio_init
                 0x100001e0       0x20 CMakeFiles/aoes_lab03_noise.dir/main.c.o
  .text.print_stats.constprop.0
-                0x10000200      0x204 CMakeFiles/aoes_lab03_noise.dir/main.c.o
+                0x10000200      0x278 CMakeFiles/aoes_lab03_noise.dir/main.c.o
  .text.startup.main
-                0x10000404      0x19c CMakeFiles/aoes_lab03_noise.dir/main.c.o
-                0x10000404                main
+                0x10000478      0x19c CMakeFiles/aoes_lab03_noise.dir/main.c.o
+                0x10000478                main
  .text.gpio_set_function
-                0x100005a0       0x3c CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.o
-                0x100005a0                gpio_set_function
+                0x10000614       0x3c CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.o
+                0x10000614                gpio_set_function
  .text.gpio_set_pulls
-                0x100005dc       0x28 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.o
-                0x100005dc                gpio_set_pulls
+                0x10000650       0x28 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.o
+                0x10000650                gpio_set_pulls
  .text.gpio_set_input_enabled
-                0x10000604       0x20 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.o
-                0x10000604                gpio_set_input_enabled
- .text.panic    0x10000624       0x30 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.o
-                0x10000624                panic
+                0x10000678       0x20 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.o
+                0x10000678                gpio_set_input_enabled
+ .text.panic    0x10000698       0x30 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.o
+                0x10000698                panic
  .text.hw_claim_or_assert
-                0x10000654       0x58 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/hardware_claim/claim.c.o
-                0x10000654                hw_claim_or_assert
+                0x100006c8       0x58 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/hardware_claim/claim.c.o
+                0x100006c8                hw_claim_or_assert
  .text.next_striped_spin_lock_num
-                0x100006ac       0x18 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_sync/sync.c.o
-                0x100006ac                next_striped_spin_lock_num
+                0x10000720       0x18 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_sync/sync.c.o
+                0x10000720                next_striped_spin_lock_num
  .text.spinlock_set_extexclall
-                0x100006c4       0x10 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.o
+                0x10000738       0x10 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.o
  .text.spin_locks_reset
-                0x100006d4       0x18 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.o
-                0x100006d4                spin_locks_reset
+                0x10000748       0x18 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.o
+                0x10000748                spin_locks_reset
  .text.runtime_init_per_core_irq_priorities
-                0x100006ec       0x40 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_irq/irq.c.o
-                0x100006ec                runtime_init_per_core_irq_priorities
+                0x10000760       0x40 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_irq/irq.c.o
+                0x10000760                runtime_init_per_core_irq_priorities
  .text.irq_set_enabled
-                0x1000072c       0x2c CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_irq/irq.c.o
-                0x1000072c                irq_set_enabled
+                0x100007a0       0x2c CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_irq/irq.c.o
+                0x100007a0                irq_set_enabled
  .text.irq_set_exclusive_handler
-                0x10000758       0x5c CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_irq/irq.c.o
-                0x10000758                irq_set_exclusive_handler
+                0x100007cc       0x5c CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_irq/irq.c.o
+                0x100007cc                irq_set_exclusive_handler
  .text.irq_remove_handler
-                0x100007b4      0x1f4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_irq/irq.c.o
-                0x100007b4                irq_remove_handler
+                0x10000828      0x1f4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_irq/irq.c.o
+                0x10000828                irq_remove_handler
  .text.irq_add_tail_to_free_list
-                0x100009a8       0xbc CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_irq/irq.c.o
-                0x100009a8                irq_add_tail_to_free_list
+                0x10000a1c       0xbc CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_irq/irq.c.o
+                0x10000a1c                irq_add_tail_to_free_list
  .text.lock_init
-                0x10000a64        0xc CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/pico_sync/lock_core.c.o
-                0x10000a64                lock_init
+                0x10000ad8        0xc CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/pico_sync/lock_core.c.o
+                0x10000ad8                lock_init
  .text.runtime_init_mutex
-                0x10000a70       0x4c CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/pico_sync/mutex.c.o
-                0x10000a70                runtime_init_mutex
+                0x10000ae4       0x4c CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/pico_sync/mutex.c.o
+                0x10000ae4                runtime_init_mutex
  .text.sleep_until_callback
-                0x10000abc       0x4c CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/pico_time/time.c.o
+                0x10000b30       0x4c CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/pico_time/time.c.o
+ *fill*         0x10000b7c        0x4 
  .text.alarm_pool_irq_handler
-                0x10000b08      0x2f0 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/pico_time/time.c.o
+                0x10000b80      0x2f0 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/pico_time/time.c.o
  .text.runtime_init_default_alarm_pool
-                0x10000df8      0x100 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/pico_time/time.c.o
-                0x10000df8                runtime_init_default_alarm_pool
+                0x10000e70      0x100 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/pico_time/time.c.o
+                0x10000e70                runtime_init_default_alarm_pool
  .text.alarm_pool_add_alarm_at_force_in_context
-                0x10000ef8       0xc8 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/pico_time/time.c.o
-                0x10000ef8                alarm_pool_add_alarm_at_force_in_context
+                0x10000f70       0xc8 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/pico_time/time.c.o
+                0x10000f70                alarm_pool_add_alarm_at_force_in_context
  .text.alarm_pool_cancel_alarm
-                0x10000fc0       0x80 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/pico_time/time.c.o
-                0x10000fc0                alarm_pool_cancel_alarm
+                0x10001038       0x80 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/pico_time/time.c.o
+                0x10001038                alarm_pool_cancel_alarm
  .text.sleep_until
-                0x10001040       0xd4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/pico_time/time.c.o
-                0x10001040                sleep_until
+                0x100010b8       0xd4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/pico_time/time.c.o
+                0x100010b8                sleep_until
  .text.sleep_ms
-                0x10001114       0x2c CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/pico_time/time.c.o
-                0x10001114                sleep_ms
+                0x1000118c       0x2c CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/pico_time/time.c.o
+                0x1000118c                sleep_ms
  .text.best_effort_wfe_or_timeout
-                0x10001140       0xd4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/pico_time/time.c.o
-                0x10001140                best_effort_wfe_or_timeout
+                0x100011b8       0xd4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/pico_time/time.c.o
+                0x100011b8                best_effort_wfe_or_timeout
  .text.timer_hardware_alarm_claim
-                0x10001214       0x24 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_timer/timer.c.o
-                0x10001214                timer_hardware_alarm_claim
+                0x1000128c       0x24 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_timer/timer.c.o
+                0x1000128c                timer_hardware_alarm_claim
  .text.timer_time_us_64
-                0x10001238       0x10 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_timer/timer.c.o
-                0x10001238                timer_time_us_64
+                0x100012b0       0x10 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_timer/timer.c.o
+                0x100012b0                timer_time_us_64
  .text.time_us_64
-                0x10001248       0x14 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_timer/timer.c.o
-                0x10001248                time_us_64
+                0x100012c0       0x14 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_timer/timer.c.o
+                0x100012c0                time_us_64
  .text.busy_wait_us
-                0x1000125c       0x64 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_timer/timer.c.o
-                0x1000125c                busy_wait_us
+                0x100012d4       0x64 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_timer/timer.c.o
+                0x100012d4                busy_wait_us
  .text.busy_wait_until
-                0x100012c0       0x24 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_timer/timer.c.o
-                0x100012c0                busy_wait_until
+                0x10001338       0x24 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_timer/timer.c.o
+                0x10001338                busy_wait_until
  .text.uart_init
-                0x100012e4      0x104 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_uart/uart.c.o
-                0x100012e4                uart_init
+                0x1000135c      0x104 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_uart/uart.c.o
+                0x1000135c                uart_init
  .text.clock_configure_undivided
-                0x100013e8       0xd0 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.o
-                0x100013e8                clock_configure_undivided
+                0x10001460       0xd0 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.o
+                0x10001460                clock_configure_undivided
  .text.clock_get_hz
-                0x100014b8        0xc CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.o
-                0x100014b8                clock_get_hz
+                0x10001530        0xc CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.o
+                0x10001530                clock_get_hz
  .text.pll_init
-                0x100014c4       0x8c CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_pll/pll.c.o
-                0x100014c4                pll_init
+                0x1000153c       0x8c CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_pll/pll.c.o
+                0x1000153c                pll_init
  .text.tick_start
-                0x10001550       0x18 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.o
-                0x10001550                tick_start
+                0x100015c8       0x18 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.o
+                0x100015c8                tick_start
  .text.rom_func_lookup
-                0x10001568       0x18 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.o
-                0x10001568                rom_func_lookup
+                0x100015e0       0x18 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.o
+                0x100015e0                rom_func_lookup
  .text.runtime_init_bootrom_locking_enable
-                0x10001580       0x14 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.o
-                0x10001580                runtime_init_bootrom_locking_enable
+                0x100015f8       0x14 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.o
+                0x100015f8                runtime_init_bootrom_locking_enable
  .text.runtime_init_boot_locks_reset
-                0x10001594       0x1c CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.o
-                0x10001594                runtime_init_boot_locks_reset
+                0x1000160c       0x1c CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.o
+                0x1000160c                runtime_init_boot_locks_reset
  .text.xosc_init
-                0x100015b0       0x30 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.o
-                0x100015b0                xosc_init
+                0x10001628       0x30 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.o
+                0x10001628                xosc_init
  .text.first_per_core_initializer
-                0x100015e0        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o
+                0x10001658        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o
  .text.hard_assertion_failure
-                0x100015e4        0xc CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o
-                0x100015e4                hard_assertion_failure
+                0x1000165c        0xc CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o
+                0x1000165c                hard_assertion_failure
  .text.runtime_run_initializers
-                0x100015f0       0x20 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o
-                0x100015f0                runtime_run_initializers
+                0x10001668       0x20 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o
+                0x10001668                runtime_run_initializers
  .text.runtime_init_early_resets
-                0x10001610       0x34 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o
-                0x10001610                runtime_init_early_resets
+                0x10001688       0x34 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o
+                0x10001688                runtime_init_early_resets
  .text.runtime_init_usb_power_down
-                0x10001644       0x1c CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o
-                0x10001644                runtime_init_usb_power_down
+                0x100016bc       0x1c CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o
+                0x100016bc                runtime_init_usb_power_down
  .text.runtime_init_per_core_enable_coprocessors
-                0x10001660       0x1c CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o
-                0x10001660                runtime_init_per_core_enable_coprocessors
+                0x100016d8       0x1c CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o
+                0x100016d8                runtime_init_per_core_enable_coprocessors
  .text.runtime_init_post_clock_resets
-                0x1000167c       0x20 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o
-                0x1000167c                runtime_init_post_clock_resets
+                0x100016f4       0x20 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o
+                0x100016f4                runtime_init_post_clock_resets
  .text.runtime_init_bootrom_reset
-                0x1000169c       0x14 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o
-                0x1000169c                runtime_init_bootrom_reset
+                0x10001714       0x14 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o
+                0x10001714                runtime_init_bootrom_reset
  .text.runtime_init_per_core_bootrom_reset
-                0x100016b0       0x14 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o
-                0x100016b0                runtime_init_per_core_bootrom_reset
+                0x10001728       0x14 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o
+                0x10001728                runtime_init_per_core_bootrom_reset
  .text.runtime_init_spin_locks_reset
-                0x100016c4        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o
-                0x100016c4                runtime_init_spin_locks_reset
+                0x1000173c        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o
+                0x1000173c                runtime_init_spin_locks_reset
  .text.runtime_init_install_ram_vector_table
-                0x100016c8       0x64 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o
-                0x100016c8                runtime_init_install_ram_vector_table
+                0x10001740       0x64 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o
+                0x10001740                runtime_init_install_ram_vector_table
  .text.runtime_init_clocks
-                0x1000172c       0xdc CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.o
-                0x1000172c                runtime_init_clocks
+                0x100017a4       0xdc CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.o
+                0x100017a4                runtime_init_clocks
  .text.__rp2350_dcp_engaged_state_save_restore
-                0x10001808       0x3a CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o
- *fill*         0x10001842        0x2 
+                0x10001880       0x3a CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o
+ *fill*         0x100018ba        0x2 
  .text.__wrap___aeabi_dadd
-                0x10001844       0x28 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o
-                0x1000184c                __wrap___aeabi_dadd
+                0x100018bc       0x28 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o
+                0x100018c4                __wrap___aeabi_dadd
  .text.__wrap___aeabi_dsub
-                0x1000186c       0x28 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o
-                0x10001874                __wrap___aeabi_dsub
+                0x100018e4       0x28 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o
+                0x100018ec                __wrap___aeabi_dsub
  .text.__wrap___aeabi_dmul
-                0x10001894       0x48 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o
-                0x1000189c                __wrap___aeabi_dmul
+                0x1000190c       0x48 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o
+                0x10001914                __wrap___aeabi_dmul
  .text.__wrap___aeabi_ddiv
-                0x100018dc       0x9c CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o
-                0x100018e4                __wrap___aeabi_ddiv
+                0x10001954       0x9c CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o
+                0x1000195c                __wrap___aeabi_ddiv
  .text.__wrap_sqrt
-                0x10001978       0x98 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o
-                0x10001980                __wrap_sqrt
+                0x100019f0       0x98 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o
+                0x100019f8                __wrap_sqrt
  .text.__wrap___aeabi_i2d
-                0x10001a10       0x24 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o
-                0x10001a18                __wrap___aeabi_i2d
-                0x10001a18                int2double
+                0x10001a88       0x24 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o
+                0x10001a90                __wrap___aeabi_i2d
+                0x10001a90                int2double
  .text.__wrap___aeabi_ui2d
-                0x10001a34       0x24 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o
-                0x10001a3c                __wrap___aeabi_ui2d
-                0x10001a3c                uint2double
+                0x10001aac       0x24 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o
+                0x10001ab4                __wrap___aeabi_ui2d
+                0x10001ab4                uint2double
  .text.__wrap___aeabi_d2iz
-                0x10001a58       0x24 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o
-                0x10001a60                __wrap___aeabi_d2iz
-                0x10001a60                double2int_z
+                0x10001ad0       0x24 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o
+                0x10001ad8                __wrap___aeabi_d2iz
+                0x10001ad8                double2int_z
  .text.__wrap___aeabi_d2uiz
-                0x10001a7c       0x24 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o
-                0x10001a84                double2uint_z
-                0x10001a84                double2uint
-                0x10001a84                __wrap___aeabi_d2uiz
+                0x10001af4       0x24 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o
+                0x10001afc                double2uint_z
+                0x10001afc                double2uint
+                0x10001afc                __wrap___aeabi_d2uiz
  .text.__wrap___aeabi_dcmpun
-                0x10001aa0       0x24 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o
-                0x10001aa8                __wrap___aeabi_dcmpun
+                0x10001b18       0x24 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o
+                0x10001b20                __wrap___aeabi_dcmpun
  .text.__wrap___aeabi_dcmplt
-                0x10001ac4       0x28 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o
-                0x10001acc                __wrap___aeabi_dcmplt
+                0x10001b3c       0x28 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o
+                0x10001b44                __wrap___aeabi_dcmplt
  .text.__wrap___aeabi_dcmpge
-                0x10001aec       0x28 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o
-                0x10001af4                __wrap___aeabi_dcmpge
+                0x10001b64       0x28 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o
+                0x10001b6c                __wrap___aeabi_dcmpge
  .text.__wrap___aeabi_dcmpgt
-                0x10001b14       0x28 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o
-                0x10001b1c                __wrap___aeabi_dcmpgt
+                0x10001b8c       0x28 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o
+                0x10001b94                __wrap___aeabi_dcmpgt
+ .text.dpack    0x10001bb4       0x58 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.o
+ .text.exptab   0x10001c0c      0x1fc CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.o
+                0x10001c0c                exptab0
+                0x10001c6c                exptab1
+                0x10001cfc                exptab2
+                0x10001d7c                logtab0
+ .text.__wrap_log
+                0x10001e08      0x358 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.o
+                0x10001fe6                __wrap_log
  .text._out_null
-                0x10001b3c        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_printf/printf.c.o
+                0x10002160        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_printf/printf.c.o
  .text._out_rev
-                0x10001b40       0x9c CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_printf/printf.c.o
+                0x10002164       0x9c CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_printf/printf.c.o
  .text._ntoa_format
-                0x10001bdc      0x2a4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_printf/printf.c.o
+                0x10002200      0x2a4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_printf/printf.c.o
  .text._out_char
-                0x10001e80        0x8 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_printf/printf.c.o
+                0x100024a4        0x8 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_printf/printf.c.o
  .text._out_fct
-                0x10001e88        0xc CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_printf/printf.c.o
- *fill*         0x10001e94        0x4 
- .text._etoa    0x10001e98      0x460 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_printf/printf.c.o
- .text._ftoa    0x100022f8      0x3f4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_printf/printf.c.o
+                0x100024ac        0xc CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_printf/printf.c.o
+ .text._etoa    0x100024b8      0x460 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_printf/printf.c.o
+ .text._ftoa    0x10002918      0x3f4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_printf/printf.c.o
  .text._vsnprintf
-                0x100026ec      0x9e8 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_printf/printf.c.o
+                0x10002d0c      0x9e8 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_printf/printf.c.o
  .text.vfctprintf
-                0x100030d4       0x28 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_printf/printf.c.o
-                0x100030d4                vfctprintf
+                0x100036f4       0x28 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_printf/printf.c.o
+                0x100036f4                vfctprintf
  .text.weak_raw_vprintf
-                0x100030fc       0x30 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_printf/printf.c.o
-                0x100030fc                weak_raw_vprintf
- .text._exit    0x1000312c        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o
-                0x1000312c                _exit
- .text._fini    0x10003130        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o
-                0x10003130                _fini
- .text.exit     0x10003134        0x8 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o
-                0x10003134                exit
+                0x1000371c       0x30 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_printf/printf.c.o
+                0x1000371c                weak_raw_vprintf
+ .text._exit    0x1000374c        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o
+                0x1000374c                _exit
+ .text._fini    0x10003750        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o
+                0x10003750                _fini
+ .text.exit     0x10003754        0x8 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o
+                0x10003754                exit
  .text.runtime_init
-                0x1000313c       0x24 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o
-                0x1000313c                runtime_init
+                0x1000375c       0x24 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o
+                0x1000375c                runtime_init
  .text.stdio_out_chars_no_crlf
-                0x10003160        0x8 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o
+                0x10003780        0x8 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o
  .text.stdio_out_chars_crlf
-                0x10003168       0xac CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o
+                0x10003788       0xac CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o
  .text.stdio_buffered_printer
-                0x10003214       0x50 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o
+                0x10003834       0x50 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o
  .text.stdio_put_string
-                0x10003264       0xf0 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o
-                0x10003264                stdio_put_string
+                0x10003884       0xf0 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o
+                0x10003884                stdio_put_string
  .text.stdio_set_driver_enabled
-                0x10003354       0x30 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o
-                0x10003354                stdio_set_driver_enabled
+                0x10003974       0x30 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o
+                0x10003974                stdio_set_driver_enabled
  .text.stdio_init_all
-                0x10003384        0xc CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o
-                0x10003384                stdio_init_all
+                0x100039a4        0xc CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o
+                0x100039a4                stdio_init_all
  .text.__wrap_putchar
-                0x10003390       0x84 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o
-                0x10003390                stdio_putchar
-                0x10003390                __wrap_putchar
+                0x100039b0       0x84 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o
+                0x100039b0                stdio_putchar
+                0x100039b0                __wrap_putchar
  .text.__wrap_puts
-                0x10003414       0x3c CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o
-                0x10003414                __wrap_puts
-                0x10003414                stdio_puts
+                0x10003a34       0x3c CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o
+                0x10003a34                __wrap_puts
+                0x10003a34                stdio_puts
  .text.__wrap_vprintf
-                0x10003450       0xc8 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o
-                0x10003450                __wrap_vprintf
-                0x10003450                stdio_vprintf
+                0x10003a70       0xc8 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o
+                0x10003a70                __wrap_vprintf
+                0x10003a70                stdio_vprintf
  .text.__wrap_printf
-                0x10003518       0x1c CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o
-                0x10003518                stdio_printf
-                0x10003518                __wrap_printf
+                0x10003b38       0x1c CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o
+                0x10003b38                stdio_printf
+                0x10003b38                __wrap_printf
  .text.stdio_uart_out_chars
-                0x10003534       0x50 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o
+                0x10003b54       0x50 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o
  .text.stdio_uart_in_chars
-                0x10003584       0x94 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o
-                0x10003584                stdio_uart_in_chars
+                0x10003ba4       0x94 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o
+                0x10003ba4                stdio_uart_in_chars
  .text.on_uart_rx
-                0x10003618       0x24 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o
+                0x10003c38       0x24 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o
  .text.stdio_uart_out_flush
-                0x1000363c       0x10 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o
+                0x10003c5c       0x10 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o
  .text.stdio_uart_set_chars_available_callback
-                0x1000364c       0x88 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o
+                0x10003c6c       0x88 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o
  .text.stdio_uart_init
-                0x100036d4       0x54 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o
-                0x100036d4                stdio_uart_init
+                0x10003cf4       0x54 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o
+                0x10003cf4                stdio_uart_init
  .text.adc_init
-                0x10003728       0x30 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_adc/adc.c.o
-                0x10003728                adc_init
- .text          0x10003758       0x5c /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v8-m.main+fp/softfp/libg.a(libc_a-strlen-stub.o)
-                0x10003758                strlen
- *fill*         0x100037b4        0x4 
- .text.__stub   0x100037b8       0x28 linker stubs
+                0x10003d48       0x30 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_adc/adc.c.o
+                0x10003d48                adc_init
+ .text          0x10003d78       0x5c /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v8-m.main+fp/softfp/libg.a(libc_a-strlen-stub.o)
+                0x10003d78                strlen
+ *fill*         0x10003dd4        0x4 
+ .text.__stub   0x10003dd8       0x28 linker stubs
  *(.fini)
  *crtbegin.o(.ctors)
  *crtbegin?.o(.ctors)
@@ -3007,204 +3000,204 @@ END GROUP
  *(EXCLUDE_FILE(*crtend.o *crtend?.o) .dtors)
  *(SORT_BY_NAME(.dtors.*))
  *(.dtors)
-                0x100037e0                        . = ALIGN (0x4)
+                0x10003e00                        . = ALIGN (0x4)
                 [!provide]                        PROVIDE (__bothinit_array_start = .)
-                0x100037e0                        PROVIDE (__preinit_array_start = .)
+                0x10003e00                        PROVIDE (__preinit_array_start = .)
  *(SORT_BY_NAME(.preinit_array.*))
  .preinit_array.00050
-                0x100037e0        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o
-                0x100037e0                __pre_init_runtime_init_bootrom_reset
+                0x10003e00        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o
+                0x10003e00                __pre_init_runtime_init_bootrom_reset
  .preinit_array.00100
-                0x100037e4        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o
-                0x100037e4                __pre_init_runtime_init_early_resets
+                0x10003e04        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o
+                0x10003e04                __pre_init_runtime_init_early_resets
  .preinit_array.00101
-                0x100037e8        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o
-                0x100037e8                __pre_init_runtime_init_usb_power_down
+                0x10003e08        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o
+                0x10003e08                __pre_init_runtime_init_usb_power_down
  .preinit_array.00500
-                0x100037ec        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o
-                0x100037ec                __pre_init_runtime_init_clocks
+                0x10003e0c        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o
+                0x10003e0c                __pre_init_runtime_init_clocks
  .preinit_array.00600
-                0x100037f0        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o
-                0x100037f0                __pre_init_runtime_init_post_clock_resets
+                0x10003e10        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o
+                0x10003e10                __pre_init_runtime_init_post_clock_resets
  .preinit_array.01000
-                0x100037f4        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.o
-                0x100037f4                __pre_init_runtime_init_boot_locks_reset
+                0x10003e14        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.o
+                0x10003e14                __pre_init_runtime_init_boot_locks_reset
  .preinit_array.01000
-                0x100037f8        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o
-                0x100037f8                __pre_init_runtime_init_spin_locks_reset
+                0x10003e18        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o
+                0x10003e18                __pre_init_runtime_init_spin_locks_reset
  .preinit_array.01010
-                0x100037fc        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.o
-                0x100037fc                __pre_init_runtime_init_bootrom_locking_enable
+                0x10003e1c        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.o
+                0x10003e1c                __pre_init_runtime_init_bootrom_locking_enable
  .preinit_array.01100
-                0x10003800        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/pico_sync/mutex.c.o
-                0x10003800                __pre_init_runtime_init_mutex
+                0x10003e20        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/pico_sync/mutex.c.o
+                0x10003e20                __pre_init_runtime_init_mutex
  .preinit_array.10080
-                0x10003804        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o
-                0x10003804                __pre_init_runtime_init_install_ram_vector_table
+                0x10003e24        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o
+                0x10003e24                __pre_init_runtime_init_install_ram_vector_table
  .preinit_array.11000
-                0x10003808        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/pico_time/time.c.o
-                0x10003808                __pre_init_runtime_init_default_alarm_pool
+                0x10003e28        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/pico_time/time.c.o
+                0x10003e28                __pre_init_runtime_init_default_alarm_pool
  .preinit_array.YYYYY
-                0x1000380c        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o
-                0x1000380c                __pre_init_first_per_core_initializer
+                0x10003e2c        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o
+                0x10003e2c                __pre_init_first_per_core_initializer
  .preinit_array.ZZZZZ.00051
-                0x10003810        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o
-                0x10003810                __pre_init_runtime_init_per_core_bootrom_reset
+                0x10003e30        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o
+                0x10003e30                __pre_init_runtime_init_per_core_bootrom_reset
  .preinit_array.ZZZZZ.00200
-                0x10003814        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o
-                0x10003814                __pre_init_runtime_init_per_core_enable_coprocessors
+                0x10003e34        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o
+                0x10003e34                __pre_init_runtime_init_per_core_enable_coprocessors
  .preinit_array.ZZZZZ.01000
-                0x10003818        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.o
-                0x10003818                __pre_init_spinlock_set_extexclall
+                0x10003e38        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.o
+                0x10003e38                __pre_init_spinlock_set_extexclall
  .preinit_array.ZZZZZ.01200
-                0x1000381c        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_irq/irq.c.o
-                0x1000381c                __pre_init_runtime_init_per_core_irq_priorities
+                0x10003e3c        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_irq/irq.c.o
+                0x10003e3c                __pre_init_runtime_init_per_core_irq_priorities
  *(.preinit_array)
-                0x10003820                        PROVIDE (__preinit_array_end = .)
-                0x10003820                        . = ALIGN (0x4)
-                0x10003820                        PROVIDE (__init_array_start = .)
+                0x10003e40                        PROVIDE (__preinit_array_end = .)
+                0x10003e40                        . = ALIGN (0x4)
+                0x10003e40                        PROVIDE (__init_array_start = .)
  *(SORT_BY_NAME(.init_array.*))
  *(.init_array)
-                0x10003820                        PROVIDE (__init_array_end = .)
+                0x10003e40                        PROVIDE (__init_array_end = .)
                 [!provide]                        PROVIDE (__bothinit_array_end = .)
-                0x10003820                        . = ALIGN (0x4)
+                0x10003e40                        . = ALIGN (0x4)
                 [!provide]                        PROVIDE (__fini_array_start = .)
  *(SORT_BY_NAME(.fini_array.*))
  *(.fini_array)
                 [!provide]                        PROVIDE (__fini_array_end = .)
                 [!provide]                        PROVIDE (__dso_handle = 0x0)
  *(.eh_frame*)
-                0x10003820                        . = ALIGN (0x4)
+                0x10003e40                        . = ALIGN (0x4)
 
-.glue_7         0x10003820        0x0
- .glue_7        0x10003820        0x0 linker stubs
+.glue_7         0x10003e40        0x0
+ .glue_7        0x10003e40        0x0 linker stubs
 
-.glue_7t        0x10003820        0x0
- .glue_7t       0x10003820        0x0 linker stubs
+.glue_7t        0x10003e40        0x0
+ .glue_7t       0x10003e40        0x0 linker stubs
 
-.vfp11_veneer   0x10003820        0x0
- .vfp11_veneer  0x10003820        0x0 linker stubs
+.vfp11_veneer   0x10003e40        0x0
+ .vfp11_veneer  0x10003e40        0x0 linker stubs
 
-.v4_bx          0x10003820        0x0
- .v4_bx         0x10003820        0x0 linker stubs
+.v4_bx          0x10003e40        0x0
+ .v4_bx         0x10003e40        0x0 linker stubs
 
-.iplt           0x10003820        0x0
- .iplt          0x10003820        0x0 CMakeFiles/aoes_lab03_noise.dir/main.c.o
+.iplt           0x10003e40        0x0
+ .iplt          0x10003e40        0x0 CMakeFiles/aoes_lab03_noise.dir/main.c.o
 
-.boot2          0x10003820        0x0
-                0x10003820                        __boot2_start__ = .
+.boot2          0x10003e40        0x0
+                0x10003e40                        __boot2_start__ = .
  *(.boot2)
-                0x10003820                        __boot2_end__ = .
+                0x10003e40                        __boot2_end__ = .
                 0x00000001                        ASSERT (((__boot2_end__ - __boot2_start__) <= 0x100), ERROR: Pico second stage bootloader must be no more than 256 bytes in size)
 
-.rodata         0x10003820      0x290
+.rodata         0x10003e40      0x390
  *(EXCLUDE_FILE(*libm.a: *lib*_a-mem*.o *libc.a: *libgcc.a:) .rodata*)
  .rodata.print_stats.constprop.0.str1.4
-                0x10003820      0x1cc CMakeFiles/aoes_lab03_noise.dir/main.c.o
-                                 0x87 (size before relaxing)
+                0x10003e40      0x2cc CMakeFiles/aoes_lab03_noise.dir/main.c.o
+                                0x187 (size before relaxing)
  .rodata.main.str1.4
-                0x100039ec       0x75 CMakeFiles/aoes_lab03_noise.dir/main.c.o
+                0x1000410c       0x75 CMakeFiles/aoes_lab03_noise.dir/main.c.o
  .rodata.panic.str1.4
-                0x100039ec       0x11 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.o
+                0x1000410c       0x11 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.o
  .rodata.timer_hardware_alarm_claim.str1.4
-                0x100039ec       0x22 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_timer/timer.c.o
+                0x1000410c       0x22 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_timer/timer.c.o
  .rodata.hard_assertion_failure.str1.4
-                0x100039ec        0xc CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o
+                0x1000410c        0xc CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o
  .rodata.str1.4
-                0x100039ec       0x48 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o
+                0x1000410c       0x48 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o
  .rodata.__bi_84
-                0x100039ec        0xc CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o
+                0x1000410c        0xc CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o
  .rodata.__bi_78
-                0x100039f8        0xc CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o
+                0x10004118        0xc CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o
  .rodata.__bi_54
-                0x10003a04        0xc CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o
+                0x10004124        0xc CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o
  .rodata.__bi_48
-                0x10003a10        0xc CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o
+                0x10004130        0xc CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o
  .rodata.__bi_42
-                0x10003a1c        0xc CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o
+                0x1000413c        0xc CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o
  .rodata.__bi_34
-                0x10003a28        0xc CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o
+                0x10004148        0xc CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o
  .rodata.__bi_26
-                0x10003a34        0xc CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o
+                0x10004154        0xc CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o
  .rodata._ftoa.str1.4
-                0x10003a40       0x15 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_printf/printf.c.o
+                0x10004160       0x15 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_printf/printf.c.o
  .rodata.pow10.0
-                0x10003a40       0x50 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_printf/printf.c.o
+                0x10004160       0x50 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_printf/printf.c.o
  .rodata.crlf_str.0
-                0x10003a90        0x2 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o
+                0x100041b0        0x2 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o
  .rodata.str1.4
-                0x10003a92       0x2c CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o
- *fill*         0x10003a92        0x2 
+                0x100041b2       0x2c CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o
+ *fill*         0x100041b2        0x2 
  .rodata.__bi_45.4
-                0x10003a94        0xc CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o
+                0x100041b4        0xc CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o
  .rodata.__bi_49.5
-                0x10003aa0        0x8 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o
+                0x100041c0        0x8 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o
  .rodata.__bi_50.6
-                0x10003aa8        0x8 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o
+                0x100041c8        0x8 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o
  *(.srodata*)
-                0x10003ab0                        . = ALIGN (0x4)
+                0x100041d0                        . = ALIGN (0x4)
  *(SORT_BY_ALIGNMENT(SORT_BY_NAME(.flashdata*)))
-                0x10003ab0                        . = ALIGN (0x4)
+                0x100041d0                        . = ALIGN (0x4)
 
 .ARM.extab
  *(.ARM.extab* .gnu.linkonce.armextab.*)
-                0x10003ab0                        __exidx_start = .
+                0x100041d0                        __exidx_start = .
 
-.ARM.exidx      0x10003ab0        0x8
+.ARM.exidx      0x100041d0        0x8
  *(.ARM.exidx* .gnu.linkonce.armexidx.*)
- .ARM.exidx     0x10003ab0        0x8 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/softfp/libgcc.a(_udivmoddi4.o)
- .ARM.exidx     0x10003ab8        0x0 /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v8-m.main+fp/softfp/libg.a(libc_a-memcpy.o)
+ .ARM.exidx     0x100041d0        0x8 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/softfp/libgcc.a(_udivmoddi4.o)
+ .ARM.exidx     0x100041d8        0x0 /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v8-m.main+fp/softfp/libg.a(libc_a-memcpy.o)
                                   0x8 (size before relaxing)
-                0x10003ab8                        __exidx_end = .
-                0x10003ab8                        . = ALIGN (0x4)
-                0x10003ab8                        __binary_info_start = .
+                0x100041d8                        __exidx_end = .
+                0x100041d8                        . = ALIGN (0x4)
+                0x100041d8                        __binary_info_start = .
 
-.binary_info    0x10003ab8       0x28
+.binary_info    0x100041d8       0x28
  *(.binary_info.keep.*)
  .binary_info.keep.__bi_ptr84
-                0x10003ab8        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o
+                0x100041d8        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o
  .binary_info.keep.__bi_ptr78
-                0x10003abc        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o
+                0x100041dc        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o
  .binary_info.keep.__bi_ptr54
-                0x10003ac0        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o
+                0x100041e0        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o
  .binary_info.keep.__bi_ptr48
-                0x10003ac4        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o
+                0x100041e4        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o
  .binary_info.keep.__bi_ptr42
-                0x10003ac8        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o
+                0x100041e8        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o
  .binary_info.keep.__bi_ptr34
-                0x10003acc        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o
+                0x100041ec        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o
  .binary_info.keep.__bi_ptr26
-                0x10003ad0        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o
+                0x100041f0        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o
  *(.binary_info.*)
  .binary_info.__bi_ptr50
-                0x10003ad4        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o
+                0x100041f4        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o
  .binary_info.__bi_ptr49
-                0x10003ad8        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o
+                0x100041f8        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o
  .binary_info.__bi_ptr45
-                0x10003adc        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o
-                0x10003ae0                        __binary_info_end = .
-                0x10003ae0                        . = ALIGN (0x4)
+                0x100041fc        0x4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o
+                0x10004200                        __binary_info_end = .
+                0x10004200                        . = ALIGN (0x4)
 
-.psram_load     0x11000000        0x0 load address 0x10003ae0
+.psram_load     0x11000000        0x0 load address 0x10004200
                 0x11000000                        __psram_start__ = .
                 0x11000000                        __psram_load_start__ = .
  *(SORT_BY_NAME(.psram_initialised.*))
                 0x11000000                        . = ALIGN (0x4)
                 0x11000000                        __psram_load_end__ = .
-                0x10003ae0                        __psram_load_source__ = LOADADDR (.psram_load)
+                0x10004200                        __psram_load_source__ = LOADADDR (.psram_load)
 
-.psram_noload   0x11000000        0x0 load address 0x10003ae0
+.psram_noload   0x11000000        0x0 load address 0x10004200
  *(SORT_BY_NAME(.psram_uninitialised.*))
                 0x11000000                        . = ALIGN (0x4)
                 0x11000000                        __psram_end__ = .
 
-.xip_ram        0x13ffc000        0x0 load address 0x10003ae0
+.xip_ram        0x13ffc000        0x0 load address 0x10004200
                 0x13ffc000                        __xip_ram_start__ = .
                 0x13ffc000                        . = ALIGN (0x4)
  *(.xip_ram*)
                 0x13ffc000                        . = ALIGN (0x4)
                 0x13ffc000                        __xip_ram_end__ = .
-                0x10003ae0                        __xip_ram_source__ = LOADADDR (.xip_ram)
+                0x10004200                        __xip_ram_source__ = LOADADDR (.xip_ram)
 
 .ram_vector_table
                 0x20000000      0x110
@@ -3218,7 +3211,7 @@ END GROUP
                 0x20000110                        . = ALIGN (0x4)
  *(.uninitialized_data*)
 
-.data           0x20000110      0x6c0 load address 0x10003ae0
+.data           0x20000110      0x6c0 load address 0x10004200
                 0x20000110                        __data_start__ = .
  *(vtable)
  *(.time_critical*)
@@ -3282,18 +3275,18 @@ END GROUP
  *(.jcr)
                 0x200007d0                        . = ALIGN (0x4)
 
-.igot.plt       0x200007d0        0x0 load address 0x100041a0
+.igot.plt       0x200007d0        0x0 load address 0x100048c0
  .igot.plt      0x200007d0        0x0 CMakeFiles/aoes_lab03_noise.dir/main.c.o
 
-.tdata          0x200007d0        0x0 load address 0x100041a0
+.tdata          0x200007d0        0x0 load address 0x100048c0
                 0x200007d0                        . = ALIGN (0x4)
  *(.tdata .tdata.* .gnu.linkonce.td.*)
                 0x200007d0                        __tdata_end = .
                 0x200007d0                        PROVIDE (__data_end__ = .)
-                0x10003ae0                        __etext = LOADADDR (.data)
+                0x10004200                        __etext = LOADADDR (.data)
                 0x200007d0                        . = ALIGN (0x4)
 
-.tbss           0x200007d0        0x0 load address 0x100041a0
+.tbss           0x200007d0        0x0 load address 0x100048c0
                 0x200007d0                        __bss_start__ = .
                 0x200007d0                        __tls_base = .
  *(.tbss .tbss.* .gnu.linkonce.tb.*)
@@ -3301,10 +3294,10 @@ END GROUP
                 0x200007d0                        . = ALIGN (0x4)
                 0x200007d0                        __tls_end = .
 
-.tbss_space     0x200007d0        0x0 load address 0x100041a0
+.tbss_space     0x200007d0        0x0 load address 0x100048c0
                 0x200007d0                        . = (__bss_start__ + SIZEOF (.tbss))
 
-.bss            0x200007d0     0x11b0 load address 0x100041a0
+.bss            0x200007d0     0x11b0 load address 0x100048c0
                 0x200007d0                        . = ALIGN (0x4)
                 0x200007d0                        __tbss_end = .
  *(SORT_BY_ALIGNMENT(SORT_BY_NAME(.bss*)))
@@ -3352,7 +3345,7 @@ END GROUP
                 [!provide]                        PROVIDE (__tls_size_align = ALIGN (__tls_size, __tls_align))
                 0x00000008                        PROVIDE (__arm32_tls_tcb_offset = MAX (0x8, __tls_align))
                 0x00000000                        PROVIDE (__tdata_size = SIZEOF (.tdata))
-                0x100041a0                        PROVIDE (__tdata_source = LOADADDR (.tdata))
+                0x100048c0                        PROVIDE (__tdata_source = LOADADDR (.tdata))
                 0x00000000                        PROVIDE (__tbss_size = SIZEOF (.tbss))
                 [!provide]                        PROVIDE (__tbss_offset = (ADDR (.tbss) - __tls_start))
 
@@ -3366,31 +3359,31 @@ END GROUP
                 0x00000000                        __tls_size_align = DEFINED (__tls_size_align)?__tls_size_align:ALIGN (__tls_size, __tls_align)
                 0x00000008                        __arm32_tls_tcb_offset = DEFINED (__arm32_tls_tcb_offset)?__arm32_tls_tcb_offset:MAX (0x8, __tls_align)
                 0x00000000                        __tdata_size = DEFINED (__tdata_size)?__tdata_size:SIZEOF (.tdata)
-                0x100041a0                        __tdata_source = DEFINED (__tdata_source)?__tdata_source:LOADADDR (.tdata)
+                0x100048c0                        __tdata_source = DEFINED (__tdata_source)?__tdata_source:LOADADDR (.tdata)
                 0x00000000                        __tbss_size = DEFINED (__tbss_size)?__tbss_size:SIZEOF (.tbss)
                 0x00000000                        __tbss_offset = DEFINED (__tbss_offset)?__tbss_offset:(ADDR (.tbss) - __tls_start)
                 0x00000001                        __tlsX_align = DEFINED (__tlsX_align)?__tlsX_align:(SIZEOF (.tlsX_not_needed_marker) > 0x0)?0x4:__tls_align
                 0x00000000                        __tlsX_size_align = DEFINED (__tlsX_size_align)?__tlsX_size_align:(SIZEOF (.tlsX_not_needed_marker) > 0x0)?0x0:__tls_size_align
 
-.tls0           0x20001980        0x0 load address 0x100041a0
+.tls0           0x20001980        0x0 load address 0x100048c0
                 0x20001980                        . = ALIGN (__tlsX_align)
                 0x20001980                        PROVIDE (__tls0_base = .)
                 0x20001980                        . = (. + __tlsX_size_align)
 
-.tls1           0x20001980        0x0 load address 0x100041a0
+.tls1           0x20001980        0x0 load address 0x100048c0
                 0x20001980                        . = ALIGN (__tlsX_align)
                 0x20001980                        PROVIDE (__tls1_base = .)
                 0x20001980                        . = (. + __tlsX_size_align)
 
 .persistent_data
-                0x20001980        0x0 load address 0x100041a0
+                0x20001980        0x0 load address 0x100048c0
                 0x20001980                        __persistent_data_start__ = .
  *(.persistent_data*)
                 0x20001980                        . = ALIGN (0x4)
                 [!provide]                        PROVIDE (__persistent_data_end__ = .)
 
 .dummy_pre_heap
-                0x20001980        0x0 load address 0x100041a0
+                0x20001980        0x0 load address 0x100048c0
                 0x20001980                        . = .
 
 .heap           0x20001980      0x800
@@ -3400,19 +3393,19 @@ END GROUP
  .heap          0x20001980      0x800 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_crt0/crt0.S.o
                 0x20080000                        __HeapLimit = DEFINED (HEAP_LIMIT)?HEAP_LIMIT:(ORIGIN (RAM) + LENGTH (RAM))
 
-.scratch_x      0x20080000        0x0 load address 0x100041a0
+.scratch_x      0x20080000        0x0 load address 0x100048c0
                 0x20080000                        __scratch_x_start__ = .
  *(.scratch_x.*)
                 0x20080000                        . = ALIGN (0x4)
                 0x20080000                        __scratch_x_end__ = .
-                0x100041a0                        __scratch_x_source__ = LOADADDR (.scratch_x)
+                0x100048c0                        __scratch_x_source__ = LOADADDR (.scratch_x)
 
-.scratch_y      0x20081000        0x0 load address 0x100041a0
+.scratch_y      0x20081000        0x0 load address 0x100048c0
                 0x20081000                        __scratch_y_start__ = .
  *(.scratch_y.*)
                 0x20081000                        . = ALIGN (0x4)
                 0x20081000                        __scratch_y_end__ = .
-                0x100041a0                        __scratch_y_source__ = LOADADDR (.scratch_y)
+                0x100048c0                        __scratch_y_source__ = LOADADDR (.scratch_y)
 
 .stack1_dummy
  *(.stack1*)
@@ -3421,11 +3414,11 @@ END GROUP
  *(.stack*)
  .stack         0x20081000      0x800 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_crt0/crt0.S.o
 
-.flash_end      0x100041a0       0x14
+.flash_end      0x100048c0       0x14
  *(.embedded_end_block*)
  .embedded_end_block
-                0x100041a0       0x14 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_crt0/crt0.S.o
-                0x100041b4                        PROVIDE (__flash_binary_end = .)
+                0x100048c0       0x14 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_crt0/crt0.S.o
+                0x100048d4                        PROVIDE (__flash_binary_end = .)
                 0x20080000                        __StackLimit = (ORIGIN (RAM) + LENGTH (RAM))
                 0x20081000                        __StackOneTop = (ORIGIN (SCRATCH_X) + LENGTH (SCRATCH_X))
                 0x20082000                        __StackTop = (ORIGIN (SCRATCH_Y) + LENGTH (SCRATCH_Y))
@@ -3445,147 +3438,149 @@ END GROUP
 OUTPUT(aoes_lab03_noise.elf elf32-littlearm)
 LOAD linker stubs
 
-.rel.dyn        0x100041b4        0x0
- .rel.iplt      0x100041b4        0x0 CMakeFiles/aoes_lab03_noise.dir/main.c.o
+.rel.dyn        0x100048d4        0x0
+ .rel.iplt      0x100048d4        0x0 CMakeFiles/aoes_lab03_noise.dir/main.c.o
 
-.debug_info     0x00000000    0x21f18
- .debug_info    0x00000000     0x1225 CMakeFiles/aoes_lab03_noise.dir/main.c.o
- .debug_info    0x00001225     0x230b CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.o
- .debug_info    0x00003530      0x1be CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.o
- .debug_info    0x000036ee      0xb62 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/hardware_claim/claim.c.o
- .debug_info    0x00004250      0x44a CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_sync/sync.c.o
- .debug_info    0x0000469a     0x1358 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.o
- .debug_info    0x000059f2     0x26b0 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_irq/irq.c.o
- .debug_info    0x000080a2      0x2e6 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/pico_sync/lock_core.c.o
- .debug_info    0x00008388     0x1d4e CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/pico_sync/mutex.c.o
- .debug_info    0x0000a0d6     0x4c7a CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/pico_time/time.c.o
- .debug_info    0x0000ed50     0x3083 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_timer/timer.c.o
- .debug_info    0x00011dd3     0x1b21 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_uart/uart.c.o
- .debug_info    0x000138f4     0x2e08 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.o
- .debug_info    0x000166fc      0x4fb CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_pll/pll.c.o
- .debug_info    0x00016bf7      0x254 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.o
- .debug_info    0x00016e4b     0x10ee CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.o
- .debug_info    0x00017f39      0x1ac CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.o
- .debug_info    0x000180e5      0x2fe CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.o
- .debug_info    0x000183e3      0x199 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.o
- .debug_info    0x0001857c      0x20e CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o
- .debug_info    0x0001878a     0x1b4c CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o
- .debug_info    0x0001a2d6      0x7ae CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.o
- .debug_info    0x0001aa84       0x23 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o
- .debug_info    0x0001aaa7      0x278 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o
- .debug_info    0x0001ad1f     0x2075 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_printf/printf.c.o
- .debug_info    0x0001cd94       0x23 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_crt0/crt0.S.o
- .debug_info    0x0001cdb7      0xc37 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o
- .debug_info    0x0001d9ee     0x1e17 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o
- .debug_info    0x0001f805     0x19a1 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o
- .debug_info    0x000211a6      0x3f8 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_adc/adc.c.o
- .debug_info    0x0002159e       0x24 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/softfp/libgcc.a(_aeabi_uldivmod.o)
- .debug_info    0x000215c2      0x6f5 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/softfp/libgcc.a(_udivmoddi4.o)
- .debug_info    0x00021cb7       0x3c /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/softfp/libgcc.a(_dvmd_tls.o)
- .debug_info    0x00021cf3      0x135 /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v8-m.main+fp/softfp/libg.a(libc_a-memset.o)
- .debug_info    0x00021e28       0x33 /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v8-m.main+fp/softfp/libg.a(libc_a-memcpy.o)
- .debug_info    0x00021e5b       0xbd /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v8-m.main+fp/softfp/libg.a(libc_a-strlen-stub.o)
+.debug_info     0x00000000    0x22022
+ .debug_info    0x00000000     0x130c CMakeFiles/aoes_lab03_noise.dir/main.c.o
+ .debug_info    0x0000130c     0x230b CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.o
+ .debug_info    0x00003617      0x1be CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.o
+ .debug_info    0x000037d5      0xb62 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/hardware_claim/claim.c.o
+ .debug_info    0x00004337      0x44a CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_sync/sync.c.o
+ .debug_info    0x00004781     0x1358 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.o
+ .debug_info    0x00005ad9     0x26b0 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_irq/irq.c.o
+ .debug_info    0x00008189      0x2e6 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/pico_sync/lock_core.c.o
+ .debug_info    0x0000846f     0x1d4e CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/pico_sync/mutex.c.o
+ .debug_info    0x0000a1bd     0x4c7a CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/pico_time/time.c.o
+ .debug_info    0x0000ee37     0x3083 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_timer/timer.c.o
+ .debug_info    0x00011eba     0x1b21 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_uart/uart.c.o
+ .debug_info    0x000139db     0x2e08 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.o
+ .debug_info    0x000167e3      0x4fb CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_pll/pll.c.o
+ .debug_info    0x00016cde      0x254 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.o
+ .debug_info    0x00016f32     0x10ee CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.o
+ .debug_info    0x00018020      0x1ac CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.o
+ .debug_info    0x000181cc      0x2fe CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.o
+ .debug_info    0x000184ca      0x199 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.o
+ .debug_info    0x00018663      0x20e CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o
+ .debug_info    0x00018871     0x1b4c CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o
+ .debug_info    0x0001a3bd      0x7ae CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.o
+ .debug_info    0x0001ab6b       0x23 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o
+ .debug_info    0x0001ab8e       0x23 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.o
+ .debug_info    0x0001abb1      0x278 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o
+ .debug_info    0x0001ae29     0x2075 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_printf/printf.c.o
+ .debug_info    0x0001ce9e       0x23 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_crt0/crt0.S.o
+ .debug_info    0x0001cec1      0xc37 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o
+ .debug_info    0x0001daf8     0x1e17 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o
+ .debug_info    0x0001f90f     0x19a1 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o
+ .debug_info    0x000212b0      0x3f8 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_adc/adc.c.o
+ .debug_info    0x000216a8       0x24 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/softfp/libgcc.a(_aeabi_uldivmod.o)
+ .debug_info    0x000216cc      0x6f5 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/softfp/libgcc.a(_udivmoddi4.o)
+ .debug_info    0x00021dc1       0x3c /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/softfp/libgcc.a(_dvmd_tls.o)
+ .debug_info    0x00021dfd      0x135 /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v8-m.main+fp/softfp/libg.a(libc_a-memset.o)
+ .debug_info    0x00021f32       0x33 /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v8-m.main+fp/softfp/libg.a(libc_a-memcpy.o)
+ .debug_info    0x00021f65       0xbd /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v8-m.main+fp/softfp/libg.a(libc_a-strlen-stub.o)
 
-.debug_abbrev   0x00000000     0x5ce9
- .debug_abbrev  0x00000000      0x382 CMakeFiles/aoes_lab03_noise.dir/main.c.o
- .debug_abbrev  0x00000382      0x506 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.o
- .debug_abbrev  0x00000888      0x12b CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.o
- .debug_abbrev  0x000009b3      0x35e CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/hardware_claim/claim.c.o
- .debug_abbrev  0x00000d11      0x230 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_sync/sync.c.o
- .debug_abbrev  0x00000f41      0x274 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.o
- .debug_abbrev  0x000011b5      0x632 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_irq/irq.c.o
- .debug_abbrev  0x000017e7      0x158 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/pico_sync/lock_core.c.o
- .debug_abbrev  0x0000193f      0x498 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/pico_sync/mutex.c.o
- .debug_abbrev  0x00001dd7      0x680 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/pico_time/time.c.o
- .debug_abbrev  0x00002457      0x4fa CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_timer/timer.c.o
- .debug_abbrev  0x00002951      0x366 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_uart/uart.c.o
- .debug_abbrev  0x00002cb7      0x54c CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.o
- .debug_abbrev  0x00003203      0x1a8 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_pll/pll.c.o
- .debug_abbrev  0x000033ab      0x146 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.o
- .debug_abbrev  0x000034f1      0x46a CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.o
- .debug_abbrev  0x0000395b       0xfb CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.o
- .debug_abbrev  0x00003a56      0x1de CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.o
- .debug_abbrev  0x00003c34      0x109 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.o
- .debug_abbrev  0x00003d3d      0x185 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o
- .debug_abbrev  0x00003ec2      0x312 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o
- .debug_abbrev  0x000041d4      0x29e CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.o
- .debug_abbrev  0x00004472       0x12 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o
- .debug_abbrev  0x00004484       0xb9 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o
- .debug_abbrev  0x0000453d      0x540 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_printf/printf.c.o
- .debug_abbrev  0x00004a7d       0x12 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_crt0/crt0.S.o
- .debug_abbrev  0x00004a8f      0x38e CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o
- .debug_abbrev  0x00004e1d      0x601 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o
- .debug_abbrev  0x0000541e      0x48f CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o
- .debug_abbrev  0x000058ad      0x141 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_adc/adc.c.o
- .debug_abbrev  0x000059ee       0x14 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/softfp/libgcc.a(_aeabi_uldivmod.o)
- .debug_abbrev  0x00005a02      0x16a /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/softfp/libgcc.a(_udivmoddi4.o)
- .debug_abbrev  0x00005b6c       0x26 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/softfp/libgcc.a(_dvmd_tls.o)
- .debug_abbrev  0x00005b92       0xb7 /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v8-m.main+fp/softfp/libg.a(libc_a-memset.o)
- .debug_abbrev  0x00005c49       0x28 /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v8-m.main+fp/softfp/libg.a(libc_a-memcpy.o)
- .debug_abbrev  0x00005c71       0x78 /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v8-m.main+fp/softfp/libg.a(libc_a-strlen-stub.o)
+.debug_abbrev   0x00000000     0x5d12
+ .debug_abbrev  0x00000000      0x399 CMakeFiles/aoes_lab03_noise.dir/main.c.o
+ .debug_abbrev  0x00000399      0x506 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.o
+ .debug_abbrev  0x0000089f      0x12b CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.o
+ .debug_abbrev  0x000009ca      0x35e CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/hardware_claim/claim.c.o
+ .debug_abbrev  0x00000d28      0x230 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_sync/sync.c.o
+ .debug_abbrev  0x00000f58      0x274 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.o
+ .debug_abbrev  0x000011cc      0x632 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_irq/irq.c.o
+ .debug_abbrev  0x000017fe      0x158 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/pico_sync/lock_core.c.o
+ .debug_abbrev  0x00001956      0x498 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/pico_sync/mutex.c.o
+ .debug_abbrev  0x00001dee      0x680 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/pico_time/time.c.o
+ .debug_abbrev  0x0000246e      0x4fa CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_timer/timer.c.o
+ .debug_abbrev  0x00002968      0x366 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_uart/uart.c.o
+ .debug_abbrev  0x00002cce      0x54c CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.o
+ .debug_abbrev  0x0000321a      0x1a8 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_pll/pll.c.o
+ .debug_abbrev  0x000033c2      0x146 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.o
+ .debug_abbrev  0x00003508      0x46a CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.o
+ .debug_abbrev  0x00003972       0xfb CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.o
+ .debug_abbrev  0x00003a6d      0x1de CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.o
+ .debug_abbrev  0x00003c4b      0x109 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.o
+ .debug_abbrev  0x00003d54      0x185 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o
+ .debug_abbrev  0x00003ed9      0x312 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o
+ .debug_abbrev  0x000041eb      0x29e CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.o
+ .debug_abbrev  0x00004489       0x12 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o
+ .debug_abbrev  0x0000449b       0x12 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.o
+ .debug_abbrev  0x000044ad       0xb9 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o
+ .debug_abbrev  0x00004566      0x540 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_printf/printf.c.o
+ .debug_abbrev  0x00004aa6       0x12 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_crt0/crt0.S.o
+ .debug_abbrev  0x00004ab8      0x38e CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o
+ .debug_abbrev  0x00004e46      0x601 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o
+ .debug_abbrev  0x00005447      0x48f CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o
+ .debug_abbrev  0x000058d6      0x141 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_adc/adc.c.o
+ .debug_abbrev  0x00005a17       0x14 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/softfp/libgcc.a(_aeabi_uldivmod.o)
+ .debug_abbrev  0x00005a2b      0x16a /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/softfp/libgcc.a(_udivmoddi4.o)
+ .debug_abbrev  0x00005b95       0x26 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/softfp/libgcc.a(_dvmd_tls.o)
+ .debug_abbrev  0x00005bbb       0xb7 /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v8-m.main+fp/softfp/libg.a(libc_a-memset.o)
+ .debug_abbrev  0x00005c72       0x28 /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v8-m.main+fp/softfp/libg.a(libc_a-memcpy.o)
+ .debug_abbrev  0x00005c9a       0x78 /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v8-m.main+fp/softfp/libg.a(libc_a-strlen-stub.o)
 
 .debug_loclists
-                0x00000000    0x10c85
+                0x00000000    0x10cb8
  .debug_loclists
-                0x00000000      0x523 CMakeFiles/aoes_lab03_noise.dir/main.c.o
+                0x00000000      0x556 CMakeFiles/aoes_lab03_noise.dir/main.c.o
  .debug_loclists
-                0x00000523     0x1922 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.o
+                0x00000556     0x1922 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.o
  .debug_loclists
-                0x00001e45      0x451 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/hardware_claim/claim.c.o
+                0x00001e78      0x451 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/hardware_claim/claim.c.o
  .debug_loclists
-                0x00002296      0x107 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_sync/sync.c.o
+                0x000022c9      0x107 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_sync/sync.c.o
  .debug_loclists
-                0x0000239d       0xa2 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.o
+                0x000023d0       0xa2 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.o
  .debug_loclists
-                0x0000243f     0x115c CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_irq/irq.c.o
+                0x00002472     0x115c CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_irq/irq.c.o
  .debug_loclists
-                0x0000359b       0x17 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/pico_sync/lock_core.c.o
+                0x000035ce       0x17 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/pico_sync/lock_core.c.o
  .debug_loclists
-                0x000035b2      0x9db CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/pico_sync/mutex.c.o
+                0x000035e5      0x9db CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/pico_sync/mutex.c.o
  .debug_loclists
-                0x00003f8d     0x29fe CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/pico_time/time.c.o
+                0x00003fc0     0x29fe CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/pico_time/time.c.o
  .debug_loclists
-                0x0000698b     0x1a37 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_timer/timer.c.o
+                0x000069be     0x1a37 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_timer/timer.c.o
  .debug_loclists
-                0x000083c2      0xc8f CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_uart/uart.c.o
+                0x000083f5      0xc8f CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_uart/uart.c.o
  .debug_loclists
-                0x00009051     0x2213 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.o
+                0x00009084     0x2213 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.o
  .debug_loclists
-                0x0000b264      0x1b7 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_pll/pll.c.o
+                0x0000b297      0x1b7 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_pll/pll.c.o
  .debug_loclists
-                0x0000b41b       0x8b CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.o
+                0x0000b44e       0x8b CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.o
  .debug_loclists
-                0x0000b4a6      0x83d CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.o
+                0x0000b4d9      0x83d CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.o
  .debug_loclists
-                0x0000bce3       0x28 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.o
+                0x0000bd16       0x28 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.o
  .debug_loclists
-                0x0000bd0b       0x78 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.o
+                0x0000bd3e       0x78 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.o
  .debug_loclists
-                0x0000bd83       0x48 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.o
+                0x0000bdb6       0x48 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.o
  .debug_loclists
-                0x0000bdcb       0x7e CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o
+                0x0000bdfe       0x7e CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o
  .debug_loclists
-                0x0000be49      0x147 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o
+                0x0000be7c      0x147 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o
  .debug_loclists
-                0x0000bf90       0x74 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.o
+                0x0000bfc3       0x74 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.o
  .debug_loclists
-                0x0000c004     0x290d CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_printf/printf.c.o
+                0x0000c037     0x290d CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_printf/printf.c.o
  .debug_loclists
-                0x0000e911      0x425 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o
+                0x0000e944      0x425 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o
  .debug_loclists
-                0x0000ed36      0xb0b CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o
+                0x0000ed69      0xb0b CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o
  .debug_loclists
-                0x0000f841      0x882 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o
+                0x0000f874      0x882 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o
  .debug_loclists
-                0x000100c3       0x98 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_adc/adc.c.o
+                0x000100f6       0x98 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_adc/adc.c.o
  .debug_loclists
-                0x0001015b      0x93f /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/softfp/libgcc.a(_udivmoddi4.o)
+                0x0001018e      0x93f /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/softfp/libgcc.a(_udivmoddi4.o)
  .debug_loclists
-                0x00010a9a      0x1c2 /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v8-m.main+fp/softfp/libg.a(libc_a-memset.o)
+                0x00010acd      0x1c2 /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v8-m.main+fp/softfp/libg.a(libc_a-memset.o)
  .debug_loclists
-                0x00010c5c       0x29 /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v8-m.main+fp/softfp/libg.a(libc_a-strlen-stub.o)
+                0x00010c8f       0x29 /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v8-m.main+fp/softfp/libg.a(libc_a-strlen-stub.o)
 
-.debug_aranges  0x00000000      0xd08
+.debug_aranges  0x00000000      0xd60
  .debug_aranges
                 0x00000000       0x30 CMakeFiles/aoes_lab03_noise.dir/main.c.o
  .debug_aranges
@@ -3633,173 +3628,179 @@ LOAD linker stubs
  .debug_aranges
                 0x00000868       0xf8 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o
  .debug_aranges
-                0x00000960       0x18 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o
+                0x00000960       0x58 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.o
  .debug_aranges
-                0x00000978       0x90 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_printf/printf.c.o
+                0x000009b8       0x18 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o
  .debug_aranges
-                0x00000a08       0x28 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_crt0/crt0.S.o
+                0x000009d0       0x90 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_printf/printf.c.o
  .debug_aranges
-                0x00000a30       0xb0 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o
+                0x00000a60       0x28 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_crt0/crt0.S.o
  .debug_aranges
-                0x00000ae0       0xc8 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o
+                0x00000a88       0xb0 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o
  .debug_aranges
-                0x00000ba8       0x80 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o
+                0x00000b38       0xc8 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o
  .debug_aranges
-                0x00000c28       0x20 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_adc/adc.c.o
+                0x00000c00       0x80 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o
  .debug_aranges
-                0x00000c48       0x20 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/softfp/libgcc.a(_aeabi_uldivmod.o)
+                0x00000c80       0x20 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_adc/adc.c.o
  .debug_aranges
-                0x00000c68       0x20 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/softfp/libgcc.a(_udivmoddi4.o)
+                0x00000ca0       0x20 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/softfp/libgcc.a(_aeabi_uldivmod.o)
  .debug_aranges
-                0x00000c88       0x20 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/softfp/libgcc.a(_dvmd_tls.o)
+                0x00000cc0       0x20 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/softfp/libgcc.a(_udivmoddi4.o)
  .debug_aranges
-                0x00000ca8       0x20 /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v8-m.main+fp/softfp/libg.a(libc_a-memset.o)
+                0x00000ce0       0x20 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/softfp/libgcc.a(_dvmd_tls.o)
  .debug_aranges
-                0x00000cc8       0x20 /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v8-m.main+fp/softfp/libg.a(libc_a-memcpy.o)
+                0x00000d00       0x20 /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v8-m.main+fp/softfp/libg.a(libc_a-memset.o)
  .debug_aranges
-                0x00000ce8       0x20 /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v8-m.main+fp/softfp/libg.a(libc_a-strlen-stub.o)
+                0x00000d20       0x20 /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v8-m.main+fp/softfp/libg.a(libc_a-memcpy.o)
+ .debug_aranges
+                0x00000d40       0x20 /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v8-m.main+fp/softfp/libg.a(libc_a-strlen-stub.o)
 
 .debug_rnglists
-                0x00000000     0x322c
+                0x00000000     0x325c
  .debug_rnglists
-                0x00000000      0x191 CMakeFiles/aoes_lab03_noise.dir/main.c.o
+                0x00000000      0x180 CMakeFiles/aoes_lab03_noise.dir/main.c.o
  .debug_rnglists
-                0x00000191      0x63b CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.o
+                0x00000180      0x63b CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.o
  .debug_rnglists
-                0x000007cc       0x19 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.o
+                0x000007bb       0x19 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.o
  .debug_rnglists
-                0x000007e5      0x104 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/hardware_claim/claim.c.o
+                0x000007d4      0x104 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/hardware_claim/claim.c.o
  .debug_rnglists
-                0x000008e9       0x67 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_sync/sync.c.o
+                0x000008d8       0x67 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_sync/sync.c.o
  .debug_rnglists
-                0x00000950       0x43 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.o
+                0x0000093f       0x43 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.o
  .debug_rnglists
-                0x00000993      0x39d CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_irq/irq.c.o
+                0x00000982      0x39d CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_irq/irq.c.o
  .debug_rnglists
-                0x00000d30       0x13 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/pico_sync/lock_core.c.o
+                0x00000d1f       0x13 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/pico_sync/lock_core.c.o
  .debug_rnglists
-                0x00000d43      0x311 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/pico_sync/mutex.c.o
+                0x00000d32      0x311 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/pico_sync/mutex.c.o
  .debug_rnglists
-                0x00001054      0x7d7 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/pico_time/time.c.o
+                0x00001043      0x7d7 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/pico_time/time.c.o
  .debug_rnglists
-                0x0000182b      0x499 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_timer/timer.c.o
+                0x0000181a      0x499 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_timer/timer.c.o
  .debug_rnglists
-                0x00001cc4      0x241 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_uart/uart.c.o
+                0x00001cb3      0x241 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_uart/uart.c.o
  .debug_rnglists
-                0x00001f05      0x63e CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.o
+                0x00001ef4      0x63e CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.o
  .debug_rnglists
-                0x00002543       0x59 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_pll/pll.c.o
+                0x00002532       0x59 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_pll/pll.c.o
  .debug_rnglists
-                0x0000259c       0x2b CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.o
+                0x0000258b       0x2b CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.o
  .debug_rnglists
-                0x000025c7      0x116 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.o
+                0x000025b6      0x116 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.o
  .debug_rnglists
-                0x000026dd       0x13 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.o
+                0x000026cc       0x13 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.o
  .debug_rnglists
-                0x000026f0       0x4f CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.o
+                0x000026df       0x4f CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.o
  .debug_rnglists
-                0x0000273f       0x2b CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.o
+                0x0000272e       0x2b CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.o
  .debug_rnglists
-                0x0000276a       0x3d CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o
+                0x00002759       0x3d CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o
  .debug_rnglists
-                0x000027a7       0x70 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o
+                0x00002796       0x70 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o
  .debug_rnglists
-                0x00002817       0x2c CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.o
+                0x00002806       0x2c CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.o
  .debug_rnglists
-                0x00002843       0xb7 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o
+                0x00002832       0xb7 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o
  .debug_rnglists
-                0x000028fa      0x2bf CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_printf/printf.c.o
+                0x000028e9       0x41 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.o
  .debug_rnglists
-                0x00002bb9       0x1b CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_crt0/crt0.S.o
+                0x0000292a      0x2bf CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_printf/printf.c.o
  .debug_rnglists
-                0x00002bd4       0xbb CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o
+                0x00002be9       0x1b CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_crt0/crt0.S.o
  .debug_rnglists
-                0x00002c8f      0x2ec CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o
+                0x00002c04       0xbb CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o
  .debug_rnglists
-                0x00002f7b      0x1f2 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o
+                0x00002cbf      0x2ec CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o
  .debug_rnglists
-                0x0000316d       0x37 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_adc/adc.c.o
+                0x00002fab      0x1f2 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o
  .debug_rnglists
-                0x000031a4       0x75 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/softfp/libgcc.a(_udivmoddi4.o)
+                0x0000319d       0x37 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_adc/adc.c.o
  .debug_rnglists
-                0x00003219       0x13 /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v8-m.main+fp/softfp/libg.a(libc_a-strlen-stub.o)
+                0x000031d4       0x75 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/softfp/libgcc.a(_udivmoddi4.o)
+ .debug_rnglists
+                0x00003249       0x13 /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v8-m.main+fp/softfp/libg.a(libc_a-strlen-stub.o)
 
-.debug_line     0x00000000    0x152b6
- .debug_line    0x00000000      0xa31 CMakeFiles/aoes_lab03_noise.dir/main.c.o
- .debug_line    0x00000a31     0x1a61 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.o
- .debug_line    0x00002492      0x1de CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.o
- .debug_line    0x00002670      0x797 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/hardware_claim/claim.c.o
- .debug_line    0x00002e07      0x363 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_sync/sync.c.o
- .debug_line    0x0000316a      0x2f0 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.o
- .debug_line    0x0000345a     0x165c CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_irq/irq.c.o
- .debug_line    0x00004ab6      0x21d CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/pico_sync/lock_core.c.o
- .debug_line    0x00004cd3     0x126d CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/pico_sync/mutex.c.o
- .debug_line    0x00005f40     0x2d92 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/pico_time/time.c.o
- .debug_line    0x00008cd2     0x1d45 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_timer/timer.c.o
- .debug_line    0x0000aa17      0xdec CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_uart/uart.c.o
- .debug_line    0x0000b803     0x2026 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.o
- .debug_line    0x0000d829      0x421 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_pll/pll.c.o
- .debug_line    0x0000dc4a      0x286 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.o
- .debug_line    0x0000ded0      0xa88 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.o
- .debug_line    0x0000e958      0x2f5 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.o
- .debug_line    0x0000ec4d      0x374 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.o
- .debug_line    0x0000efc1      0x2ba CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.o
- .debug_line    0x0000f27b      0x270 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o
- .debug_line    0x0000f4eb      0x605 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o
- .debug_line    0x0000faf0      0x4a7 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.o
- .debug_line    0x0000ff97      0x293 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o
- .debug_line    0x0001022a      0x10a CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o
- .debug_line    0x00010334     0x193c CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_printf/printf.c.o
- .debug_line    0x00011c70       0xa0 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_crt0/crt0.S.o
- .debug_line    0x00011d10      0x7a4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o
- .debug_line    0x000124b4     0x139c CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o
- .debug_line    0x00013850      0xe21 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o
- .debug_line    0x00014671      0x2e8 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_adc/adc.c.o
- .debug_line    0x00014959       0x4e /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/softfp/libgcc.a(_aeabi_uldivmod.o)
- .debug_line    0x000149a7      0x55e /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/softfp/libgcc.a(_udivmoddi4.o)
- .debug_line    0x00014f05       0x4a /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/softfp/libgcc.a(_dvmd_tls.o)
- .debug_line    0x00014f4f      0x1b6 /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v8-m.main+fp/softfp/libg.a(libc_a-memset.o)
- .debug_line    0x00015105       0xbd /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v8-m.main+fp/softfp/libg.a(libc_a-memcpy.o)
- .debug_line    0x000151c2       0xf4 /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v8-m.main+fp/softfp/libg.a(libc_a-strlen-stub.o)
+.debug_line     0x00000000    0x1578c
+ .debug_line    0x00000000      0xa5f CMakeFiles/aoes_lab03_noise.dir/main.c.o
+ .debug_line    0x00000a5f     0x1a61 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.o
+ .debug_line    0x000024c0      0x1de CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.o
+ .debug_line    0x0000269e      0x797 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/hardware_claim/claim.c.o
+ .debug_line    0x00002e35      0x363 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_sync/sync.c.o
+ .debug_line    0x00003198      0x2f0 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.o
+ .debug_line    0x00003488     0x165c CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_irq/irq.c.o
+ .debug_line    0x00004ae4      0x21d CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/pico_sync/lock_core.c.o
+ .debug_line    0x00004d01     0x126d CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/pico_sync/mutex.c.o
+ .debug_line    0x00005f6e     0x2d92 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/pico_time/time.c.o
+ .debug_line    0x00008d00     0x1d45 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_timer/timer.c.o
+ .debug_line    0x0000aa45      0xdec CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_uart/uart.c.o
+ .debug_line    0x0000b831     0x2026 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.o
+ .debug_line    0x0000d857      0x421 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_pll/pll.c.o
+ .debug_line    0x0000dc78      0x286 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.o
+ .debug_line    0x0000defe      0xa88 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.o
+ .debug_line    0x0000e986      0x2f5 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.o
+ .debug_line    0x0000ec7b      0x374 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.o
+ .debug_line    0x0000efef      0x2ba CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.o
+ .debug_line    0x0000f2a9      0x270 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o
+ .debug_line    0x0000f519      0x605 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o
+ .debug_line    0x0000fb1e      0x4a7 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.o
+ .debug_line    0x0000ffc5      0x293 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o
+ .debug_line    0x00010258      0x4a8 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.o
+ .debug_line    0x00010700      0x10a CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o
+ .debug_line    0x0001080a     0x193c CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_printf/printf.c.o
+ .debug_line    0x00012146       0xa0 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_crt0/crt0.S.o
+ .debug_line    0x000121e6      0x7a4 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o
+ .debug_line    0x0001298a     0x139c CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o
+ .debug_line    0x00013d26      0xe21 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o
+ .debug_line    0x00014b47      0x2e8 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_adc/adc.c.o
+ .debug_line    0x00014e2f       0x4e /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/softfp/libgcc.a(_aeabi_uldivmod.o)
+ .debug_line    0x00014e7d      0x55e /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/softfp/libgcc.a(_udivmoddi4.o)
+ .debug_line    0x000153db       0x4a /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/softfp/libgcc.a(_dvmd_tls.o)
+ .debug_line    0x00015425      0x1b6 /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v8-m.main+fp/softfp/libg.a(libc_a-memset.o)
+ .debug_line    0x000155db       0xbd /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v8-m.main+fp/softfp/libg.a(libc_a-memcpy.o)
+ .debug_line    0x00015698       0xf4 /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v8-m.main+fp/softfp/libg.a(libc_a-strlen-stub.o)
 
-.debug_str      0x00000000     0x6400
- .debug_str     0x00000000     0x6400 CMakeFiles/aoes_lab03_noise.dir/main.c.o
-                                0xd21 (size before relaxing)
- .debug_str     0x00006400      0xd78 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.o
- .debug_str     0x00006400      0x237 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.o
- .debug_str     0x00006400      0x394 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/hardware_claim/claim.c.o
- .debug_str     0x00006400      0x33f CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_sync/sync.c.o
- .debug_str     0x00006400      0xb50 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.o
- .debug_str     0x00006400      0xc7e CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_irq/irq.c.o
- .debug_str     0x00006400      0x4ec CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/pico_sync/lock_core.c.o
- .debug_str     0x00006400      0x904 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/pico_sync/mutex.c.o
- .debug_str     0x00006400     0x1322 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/pico_time/time.c.o
- .debug_str     0x00006400      0xb9e CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_timer/timer.c.o
- .debug_str     0x00006400     0x134d CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_uart/uart.c.o
- .debug_str     0x00006400     0x116f CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.o
- .debug_str     0x00006400      0x4c2 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_pll/pll.c.o
- .debug_str     0x00006400      0x2e3 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.o
- .debug_str     0x00006400      0x97b CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.o
- .debug_str     0x00006400      0x2cb CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.o
- .debug_str     0x00006400      0x2a9 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.o
- .debug_str     0x00006400      0x25c CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.o
- .debug_str     0x00006400      0x2bd CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o
- .debug_str     0x00006400     0x11af CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o
- .debug_str     0x00006400      0x4fe CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.o
- .debug_str     0x00006400       0xa0 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o
- .debug_str     0x00006400      0x408 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o
- .debug_str     0x00006400      0x4b9 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_printf/printf.c.o
- .debug_str     0x00006400       0x92 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_crt0/crt0.S.o
- .debug_str     0x00006400      0x8ce CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o
- .debug_str     0x00006400     0x1139 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o
- .debug_str     0x00006400     0x130f CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o
- .debug_str     0x00006400      0x471 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_adc/adc.c.o
- .debug_str     0x00006400       0xa9 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/softfp/libgcc.a(_aeabi_uldivmod.o)
- .debug_str     0x00006400      0x691 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/softfp/libgcc.a(_udivmoddi4.o)
- .debug_str     0x00006400       0xc9 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/softfp/libgcc.a(_dvmd_tls.o)
- .debug_str     0x00006400      0x1b6 /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v8-m.main+fp/softfp/libg.a(libc_a-memset.o)
- .debug_str     0x00006400       0xad /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v8-m.main+fp/softfp/libg.a(libc_a-memcpy.o)
- .debug_str     0x00006400      0x1ac /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v8-m.main+fp/softfp/libg.a(libc_a-strlen-stub.o)
+.debug_str      0x00000000     0x644b
+ .debug_str     0x00000000     0x644b CMakeFiles/aoes_lab03_noise.dir/main.c.o
+                                0xd37 (size before relaxing)
+ .debug_str     0x0000644b      0xd78 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.o
+ .debug_str     0x0000644b      0x237 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.o
+ .debug_str     0x0000644b      0x394 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/hardware_claim/claim.c.o
+ .debug_str     0x0000644b      0x33f CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_sync/sync.c.o
+ .debug_str     0x0000644b      0xb50 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.o
+ .debug_str     0x0000644b      0xc7e CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_irq/irq.c.o
+ .debug_str     0x0000644b      0x4ec CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/pico_sync/lock_core.c.o
+ .debug_str     0x0000644b      0x904 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/pico_sync/mutex.c.o
+ .debug_str     0x0000644b     0x1322 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/common/pico_time/time.c.o
+ .debug_str     0x0000644b      0xb9e CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_timer/timer.c.o
+ .debug_str     0x0000644b     0x134d CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_uart/uart.c.o
+ .debug_str     0x0000644b     0x116f CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.o
+ .debug_str     0x0000644b      0x4c2 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_pll/pll.c.o
+ .debug_str     0x0000644b      0x2e3 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.o
+ .debug_str     0x0000644b      0x97b CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.o
+ .debug_str     0x0000644b      0x2cb CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.o
+ .debug_str     0x0000644b      0x2a9 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.o
+ .debug_str     0x0000644b      0x25c CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.o
+ .debug_str     0x0000644b      0x2bd CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o
+ .debug_str     0x0000644b     0x11af CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o
+ .debug_str     0x0000644b      0x4fe CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.o
+ .debug_str     0x0000644b       0xa0 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o
+ .debug_str     0x0000644b       0x9e CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.o
+ .debug_str     0x0000644b      0x408 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o
+ .debug_str     0x0000644b      0x4b9 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_printf/printf.c.o
+ .debug_str     0x0000644b       0x92 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_crt0/crt0.S.o
+ .debug_str     0x0000644b      0x8ce CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o
+ .debug_str     0x0000644b     0x1139 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o
+ .debug_str     0x0000644b     0x130f CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o
+ .debug_str     0x0000644b      0x471 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_adc/adc.c.o
+ .debug_str     0x0000644b       0xa9 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/softfp/libgcc.a(_aeabi_uldivmod.o)
+ .debug_str     0x0000644b      0x691 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/softfp/libgcc.a(_udivmoddi4.o)
+ .debug_str     0x0000644b       0xc9 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/softfp/libgcc.a(_dvmd_tls.o)
+ .debug_str     0x0000644b      0x1b6 /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v8-m.main+fp/softfp/libg.a(libc_a-memset.o)
+ .debug_str     0x0000644b       0xad /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v8-m.main+fp/softfp/libg.a(libc_a-memcpy.o)
+ .debug_str     0x0000644b      0x1ac /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v8-m.main+fp/softfp/libg.a(libc_a-strlen-stub.o)
 
 .comment        0x00000000       0x26
  .comment       0x00000000       0x26 CMakeFiles/aoes_lab03_noise.dir/main.c.o
@@ -3886,31 +3887,33 @@ LOAD linker stubs
  .ARM.attributes
                 0x000004f8       0x28 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o
  .ARM.attributes
-                0x00000520       0x38 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o
+                0x00000520       0x28 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.o
  .ARM.attributes
-                0x00000558       0x38 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_printf/printf.c.o
+                0x00000548       0x38 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o
  .ARM.attributes
-                0x00000590       0x28 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_crt0/crt0.S.o
+                0x00000580       0x38 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_printf/printf.c.o
  .ARM.attributes
-                0x000005b8       0x38 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o
+                0x000005b8       0x28 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_crt0/crt0.S.o
  .ARM.attributes
-                0x000005f0       0x38 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o
+                0x000005e0       0x38 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o
  .ARM.attributes
-                0x00000628       0x38 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o
+                0x00000618       0x38 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o
  .ARM.attributes
-                0x00000660       0x38 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_adc/adc.c.o
+                0x00000650       0x38 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o
  .ARM.attributes
-                0x00000698       0x26 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/softfp/libgcc.a(_aeabi_uldivmod.o)
+                0x00000688       0x38 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/hardware_adc/adc.c.o
  .ARM.attributes
-                0x000006be       0x36 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/softfp/libgcc.a(_udivmoddi4.o)
+                0x000006c0       0x26 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/softfp/libgcc.a(_aeabi_uldivmod.o)
  .ARM.attributes
-                0x000006f4       0x26 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/softfp/libgcc.a(_dvmd_tls.o)
+                0x000006e6       0x36 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/softfp/libgcc.a(_udivmoddi4.o)
  .ARM.attributes
-                0x0000071a       0x36 /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v8-m.main+fp/softfp/libg.a(libc_a-memset.o)
+                0x0000071c       0x26 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/softfp/libgcc.a(_dvmd_tls.o)
  .ARM.attributes
-                0x00000750       0x24 /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v8-m.main+fp/softfp/libg.a(libc_a-memcpy.o)
+                0x00000742       0x36 /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v8-m.main+fp/softfp/libg.a(libc_a-memset.o)
  .ARM.attributes
-                0x00000774       0x36 /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v8-m.main+fp/softfp/libg.a(libc_a-strlen-stub.o)
+                0x00000778       0x24 /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v8-m.main+fp/softfp/libg.a(libc_a-memcpy.o)
+ .ARM.attributes
+                0x0000079c       0x36 /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v8-m.main+fp/softfp/libg.a(libc_a-strlen-stub.o)
 
 .debug_frame    0x00000000     0x2068
  .debug_frame   0x00000000       0x84 CMakeFiles/aoes_lab03_noise.dir/main.c.o
@@ -3946,15 +3949,17 @@ LOAD linker stubs
  .debug_frame   0x00002048       0x20 /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v8-m.main+fp/softfp/libg.a(libc_a-strlen-stub.o)
 
 .debug_line_str
-                0x00000000      0x20f
+                0x00000000      0x220
  .debug_line_str
-                0x00000000      0x20f CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o
+                0x00000000      0x220 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_aeabi_dcp.S.o
                                  0x94 (size before relaxing)
  .debug_line_str
-                0x0000020f       0x86 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_crt0/crt0.S.o
+                0x00000220       0x92 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_double/double_sci_m33.S.o
  .debug_line_str
-                0x0000020f       0x9d /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/softfp/libgcc.a(_aeabi_uldivmod.o)
+                0x00000220       0x86 CMakeFiles/aoes_lab03_noise.dir/home/embedded/pico-sdk/src/rp2_common/pico_crt0/crt0.S.o
  .debug_line_str
-                0x0000020f       0xa1 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/softfp/libgcc.a(_dvmd_tls.o)
+                0x00000220       0x9d /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/softfp/libgcc.a(_aeabi_uldivmod.o)
  .debug_line_str
-                0x0000020f       0x9a /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v8-m.main+fp/softfp/libg.a(libc_a-memcpy.o)
+                0x00000220       0xa1 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/softfp/libgcc.a(_dvmd_tls.o)
+ .debug_line_str
+                0x00000220       0x9a /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v8-m.main+fp/softfp/libg.a(libc_a-memcpy.o)

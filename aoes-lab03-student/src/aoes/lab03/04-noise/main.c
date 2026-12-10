@@ -84,6 +84,21 @@ static void print_stats(const char *tag, const uint16_t *b, int n) {
     printf("\n=== %s ===\n", tag);
     printf("Mean:       %.2f\n", mean);
     printf("Sigma:      %.2f\n", sigma);
+
+    // Task3
+    if (sigma > 0.0) {
+        double metric = 12.0 - log2(sigma);
+
+        printf("DC noise bit metric: %.2f bits (sigma = %.2f counts)\n",
+            metric, sigma);
+
+        printf("For this DC capture, the DC noise bit metric is %.2f, calculated from sigma = %.2f counts. It is a rest-noise shorthand, not a SINAD-based ENOB.\n",
+            metric, sigma);
+    } else {
+        printf("DC noise bit metric: identical codes (sigma = 0)\n");
+    }
+    // end Task 3
+
     printf("Min:        %u\n", min);
     printf("Max:        %u\n", max);
     printf("Peak-to-peak: %u\n", max - min);
