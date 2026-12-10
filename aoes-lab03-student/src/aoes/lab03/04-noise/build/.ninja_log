@@ -132,3 +132,13 @@
 187	235	1796900775834473267	/home/embedded/Emb_Arch_lab3/aoes-lab03-student/src/aoes/lab03/04-noise/build/aoes_lab03_noise.hex	a70a3cbaf5f4714f
 187	235	1796900775834473267	/home/embedded/Emb_Arch_lab3/aoes-lab03-student/src/aoes/lab03/04-noise/build/aoes_lab03_noise.bin	a70a3cbaf5f4714f
 187	235	1796900775834473267	/home/embedded/Emb_Arch_lab3/aoes-lab03-student/src/aoes/lab03/04-noise/build/aoes_lab03_noise.uf2	a70a3cbaf5f4714f
+7	196	1796901192772290133	CMakeFiles/aoes_lab03_noise.dir/main.c.o	bfae1157ae13ffd2
+196	250	1796901192830113104	aoes_lab03_noise.elf	a70a3cbaf5f4714f
+196	250	1796901192830113104	aoes_lab03_noise.dis	a70a3cbaf5f4714f
+196	250	1796901192830113104	aoes_lab03_noise.hex	a70a3cbaf5f4714f
+196	250	1796901192830113104	aoes_lab03_noise.bin	a70a3cbaf5f4714f
+196	250	1796901192830113104	aoes_lab03_noise.uf2	a70a3cbaf5f4714f
+196	250	1796901192830113104	/home/embedded/Emb_Arch_lab3/aoes-lab03-student/src/aoes/lab03/04-noise/build/aoes_lab03_noise.dis	a70a3cbaf5f4714f
+196	250	1796901192830113104	/home/embedded/Emb_Arch_lab3/aoes-lab03-student/src/aoes/lab03/04-noise/build/aoes_lab03_noise.hex	a70a3cbaf5f4714f
+196	250	1796901192830113104	/home/embedded/Emb_Arch_lab3/aoes-lab03-student/src/aoes/lab03/04-noise/build/aoes_lab03_noise.bin	a70a3cbaf5f4714f
+196	250	1796901192830113104	/home/embedded/Emb_Arch_lab3/aoes-lab03-student/src/aoes/lab03/04-noise/build/aoes_lab03_noise.uf2	a70a3cbaf5f4714f

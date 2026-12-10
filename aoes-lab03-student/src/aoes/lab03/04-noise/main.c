@@ -284,12 +284,24 @@ static void task5_step_response(void) {
 }
 // End Task 5
 
-/*
 // TODO C (Task 7): y[n] = y[n-1] + alpha * (x[n] - y[n-1]), starting with y[0] = x[0].
 static void ema(const uint16_t *x, uint16_t *y, int n, float alpha) {
-#error "TODO C remains: implement the recursive first-order filter"
+    if (n <= 0) {
+        return;
+    }
+
+    // Initial output equals the first input sample.
+    y[0] = x[0];
+
+    // Recursive EMA filter.
+    for (int i = 1; i < n; i++) {
+        float previous = (float)y[i - 1];
+
+        float result = previous + alpha * ((float)x[i] - previous);
+
+        y[i] = (uint16_t)(result + 0.5f);
+    }
 }
-*/
 
 int main(void) {
     stdio_init_all();
@@ -326,13 +338,11 @@ int main(void) {
     // Task 5
     task5_step_response();
 
-    /*
     // Task 7: first-order filter on the X capture, after the warm-up.
     ema(raw_x, filtered, N_RAW, 1.0f / 8.0f);
     print_stats("alpha=1/8 after 40-sample warm-up", filtered + 40, N_RAW - 40);
     ema(raw_x, filtered, N_RAW, 1.0f / 32.0f);
     print_stats("alpha=1/32 after 160-sample warm-up", filtered + 160, N_RAW - 160);
-    */
 
     printf("done\n");
     while (true) tight_loop_contents();
