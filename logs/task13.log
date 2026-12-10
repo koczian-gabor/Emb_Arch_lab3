@@ -1,0 +1,14 @@
+>> serial monitor on /dev/ttyACM0 — probe UART bridge (CMSIS-DAP firmware on PID 0009)
+   what happens: the program's printf goes out of UART0 (GP0/GP1) to the probe bridge and/or the Pico's own USB-CDC; this reads the port named above ('picolab monitor usb' for USB-CDC-only firmware)
+   (no output? the program needs pico_enable_stdio_uart(<name> 1); with a separate
+    Debug Probe, also wire GP0->probe RX / GP1->probe TX / GND;
+    USB-CDC needs the Pico's own USB cable in the PC. Ctrl-C to quit.)
+$ picolab/serial-term.sh /dev/ttyACM0 115200     # = stty -F /dev/ttyACM0 115200 raw -echo; cat /dev/ttyACM0   (or: picocom -b 115200 /dev/ttyACM0)
+connected to /dev/ttyACM0 @ 115200  (type + Enter to send, Ctrl-C to quit)
+=== Lab 3 Task 13: alias fold, fs = 2000 Hz, 512 samples ===
+f=  300  crossings=153  block= 255.49 ms  observed=  299.42 Hz
+f=  900  crossings=459  block= 255.50 ms  observed=  898.24 Hz
+f= 1100  crossings=460  block= 255.50 ms  observed=  900.20 Hz
+f= 1500  crossings=256  block= 255.50 ms  observed=  500.98 Hz
+f= 1800  crossings=102  block= 255.50 ms  observed=  199.61 Hz
+done

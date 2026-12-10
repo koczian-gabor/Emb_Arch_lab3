@@ -43,15 +43,55 @@ static bool sample_cb(struct repeating_timer *t) {
 // TODO A (Task 13): subtract the block mean, then count the sign changes
 // between neighbouring samples.
 static int count_crossings(const volatile uint16_t *x, int n) {
-#error "TODO A remains: subtract the block mean and count sign changes"
-    return 0;
+//#error "TODO A remains: subtract the block mean and count sign changes"
+    // Calculate block mean
+    double sum = 0.0;
+
+    for (int i = 0; i < n; i++) {
+        sum += x[i];
+    }
+
+    double mean = sum / n;
+
+    // Count sign changes around the mean
+    int crossings = 0;
+    int previous_sign = 0;
+
+    for (int i = 0; i < n; i++) {
+        double value = (double)x[i] - mean;
+
+        int current_sign = 0;
+
+        if (value > 0) {
+            current_sign = 1;
+        } else if (value < 0) {
+            current_sign = -1;
+        }
+
+        if (current_sign != 0) {
+            if (previous_sign != 0 &&
+                current_sign != previous_sign) {
+                crossings++;
+            }
+
+            previous_sign = current_sign;
+        }
+    }
+
+    return crossings;
 }
 
 // TODO B (Task 13): f_obs = crossings / (2 * block duration). Use the duration
 // from the first and last time stamps, in seconds.
 static double alias_frequency(int crossings, uint64_t t_first, uint64_t t_last) {
-#error "TODO B remains: convert the crossing count and block duration to Hz"
-    return 0.0;
+//#error "TODO B remains: convert the crossing count and block duration to Hz"
+    double duration_seconds =
+        (double)(t_last - t_first) / 1000000.0;
+
+    double frequency =
+        (double)crossings / (2.0 * duration_seconds);
+
+    return frequency;
 }
 
 int main(void) {
