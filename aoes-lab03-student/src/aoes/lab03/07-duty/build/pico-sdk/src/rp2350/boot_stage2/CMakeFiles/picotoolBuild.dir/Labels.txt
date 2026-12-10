@@ -1,0 +1,14 @@
+# Target labels
+ picotoolBuild
+# Source files and their labels
+/home/embedded/Emb_Arch_lab3/aoes-lab03-student/src/aoes/lab03/07-duty/build/pico-sdk/src/rp2350/boot_stage2/CMakeFiles/picotoolBuild
+/home/embedded/Emb_Arch_lab3/aoes-lab03-student/src/aoes/lab03/07-duty/build/pico-sdk/src/rp2350/boot_stage2/CMakeFiles/picotoolBuild.rule
+/home/embedded/Emb_Arch_lab3/aoes-lab03-student/src/aoes/lab03/07-duty/build/pico-sdk/src/rp2350/boot_stage2/CMakeFiles/picotoolBuild-complete.rule
+/home/embedded/Emb_Arch_lab3/aoes-lab03-student/src/aoes/lab03/07-duty/build/pico-sdk/src/rp2350/boot_stage2/picotool/src/picotoolBuild-stamp/picotoolBuild-build.rule
+/home/embedded/Emb_Arch_lab3/aoes-lab03-student/src/aoes/lab03/07-duty/build/pico-sdk/src/rp2350/boot_stage2/picotool/src/picotoolBuild-stamp/picotoolBuild-configure.rule
+/home/embedded/Emb_Arch_lab3/aoes-lab03-student/src/aoes/lab03/07-duty/build/pico-sdk/src/rp2350/boot_stage2/picotool/src/picotoolBuild-stamp/picotoolBuild-download.rule
+/home/embedded/Emb_Arch_lab3/aoes-lab03-student/src/aoes/lab03/07-duty/build/pico-sdk/src/rp2350/boot_stage2/picotool/src/picotoolBuild-stamp/picotoolBuild-install.rule
+/home/embedded/Emb_Arch_lab3/aoes-lab03-student/src/aoes/lab03/07-duty/build/pico-sdk/src/rp2350/boot_stage2/picotool/src/picotoolBuild-stamp/picotoolBuild-mkdir.rule
+/home/embedded/Emb_Arch_lab3/aoes-lab03-student/src/aoes/lab03/07-duty/build/pico-sdk/src/rp2350/boot_stage2/picotool/src/picotoolBuild-stamp/picotoolBuild-patch.rule
+/home/embedded/Emb_Arch_lab3/aoes-lab03-student/src/aoes/lab03/07-duty/build/pico-sdk/src/rp2350/boot_stage2/picotool/src/picotoolBuild-stamp/picotoolBuild-test.rule
+/home/embedded/Emb_Arch_lab3/aoes-lab03-student/src/aoes/lab03/07-duty/build/pico-sdk/src/rp2350/boot_stage2/picotool/src/picotoolBuild-stamp/picotoolBuild-update.rule

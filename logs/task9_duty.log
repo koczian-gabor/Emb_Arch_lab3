@@ -1,0 +1,214 @@
+>> serial monitor on /dev/ttyACM0 — probe UART bridge (CMSIS-DAP firmware on PID 0009)
+   what happens: the program's printf goes out of UART0 (GP0/GP1) to the probe bridge and/or the Pico's own USB-CDC; this reads the port named above ('picolab monitor usb' for USB-CDC-only firmware)
+   (no output? the program needs pico_enable_stdio_uart(<name> 1); with a separate
+    Debug Probe, also wire GP0->probe RX / GP1->probe TX / GND;
+    USB-CDC needs the Pico's own USB cable in the PC. Ctrl-C to quit.)
+$ picolab/serial-term.sh /dev/ttyACM0 115200     # = stty -F /dev/ttyACM0 115200 raw -echo; cat /dev/ttyACM0   (or: picocom -b 115200 /dev/ttyACM0)
+connected to /dev/ttyACM0 @ 115200  (type + Enter to send, Ctrl-C to quit)
+   samples=4096 interval=89 us actual_time=376.832 ms
+   duty=30% mean=1229.83 nominal=30.03% deviation=0.03%
+Duty set to  35 %  (level =  350 / 1000)
+Duty set to  40 %  (level =  400 / 1000)
+   samples=4096 interval=89 us actual_time=376.832 ms
+   duty=40% mean=1637.32 nominal=39.98% deviation=-0.02%
+Duty set to  45 %  (level =  450 / 1000)
+Duty set to  50 %  (level =  500 / 1000)
+   samples=4096 interval=89 us actual_time=376.832 ms
+   duty=50% mean=2043.70 nominal=49.91% deviation=-0.09%
+   samples=4096 interval=53 us actual_time=229.376 ms
+   interval=53 us mean=2026.57 estimated=49.49% deviation=-0.51%
+   samples=4096 interval=199 us actual_time=827.392 ms
+   interval=199 us mean=2043.56 estimated=49.90% deviation=-0.10%
+Duty set to  55 %  (level =  550 / 1000)
+Duty set to  60 %  (level =  600 / 1000)
+   samples=4096 interval=89 us actual_time=376.832 ms
+   duty=60% mean=2451.20 nominal=59.86% deviation=-0.14%
+Duty set to  65 %  (level =  650 / 1000)
+Duty set to  70 %  (level =  700 / 1000)
+   samples=4096 interval=89 us actual_time=376.832 ms
+   duty=70% mean=2856.63 nominal=69.76% deviation=-0.24%
+Duty set to  75 %  (level =  750 / 1000)
+Duty set to  80 %  (level =  800 / 1000)
+   samples=4096 interval=89 us actual_time=376.832 ms
+   duty=80% mean=3265.14 nominal=79.73% deviation=-0.27%
+Duty set to  85 %  (level =  850 / 1000)
+Duty set to  90 %  (level =  900 / 1000)
+   samples=4096 interval=89 us actual_time=376.832 ms
+   duty=90% mean=3671.55 nominal=89.66% deviation=-0.34%
+   samples=4096 interval=53 us actual_time=229.376 ms
+   interval=53 us mean=3656.25 estimated=89.29% deviation=-0.71%
+   samples=4096 interval=199 us actual_time=827.392 ms
+   interval=199 us mean=3671.33 estimated=89.65% deviation=-0.35%
+Duty set to  95 %  (level =  950 / 1000)
+Duty set to 100 %  (level = 1000 / 1000)
+   samples=4096 interval=89 us actual_time=376.832 ms
+   duty=100% mean=4078.85 nominal=99.61% deviation=-0.39%
+Duty set to   0 %  (level =    0 / 1000)
+   samples=4096 interval=89 us actual_time=376.832 ms
+   duty=0% mean=8.42 nominal=0.21% deviation=0.21%
+Duty set to   5 %  (level =   50 / 1000)
+Duty set to  10 %  (level =  100 / 1000)
+   samples=4096 interval=89 us actual_time=376.832 ms
+   duty=10% mean=415.93 nominal=10.16% deviation=0.16%
+   samples=4096 interval=53 us actual_time=229.376 ms
+   interval=53 us mean=432.91 estimated=10.57% deviation=0.57%
+   samples=4096 interval=199 us actual_time=827.392 ms
+   interval=199 us mean=415.84 estimated=10.15% deviation=0.15%
+Duty set to  15 %  (level =  150 / 1000)
+Duty set to  20 %  (level =  200 / 1000)
+   samples=4096 interval=89 us actual_time=376.832 ms
+   duty=20% mean=822.28 nominal=20.08% deviation=0.08%
+Duty set to  25 %  (level =  250 / 1000)
+Duty set to  30 %  (level =  300 / 1000)
+   samples=4096 interval=89 us actual_time=376.832 ms
+   duty=30% mean=1230.81 nominal=30.06% deviation=0.06%
+Duty set to  35 %  (level =  350 / 1000)
+Duty set to  40 %  (level =  400 / 1000)
+   samples=4096 interval=89 us actual_time=376.832 ms
+   duty=40% mean=1637.24 nominal=39.98% deviation=-0.02%
+Duty set to  45 %  (level =  450 / 1000)
+Duty set to  50 %  (level =  500 / 1000)
+   samples=4096 interval=89 us actual_time=376.832 ms
+   duty=50% mean=2044.72 nominal=49.93% deviation=-0.07%
+   samples=4096 interval=53 us actual_time=229.376 ms
+   interval=53 us mean=2024.75 estimated=49.44% deviation=-0.56%
+   samples=4096 interval=199 us actual_time=827.392 ms
+   interval=199 us mean=2042.60 estimated=49.88% deviation=-0.12%
+Duty set to  55 %  (level =  550 / 1000)
+Duty set to  60 %  (level =  600 / 1000)
+   samples=4096 interval=89 us actual_time=376.832 ms
+   duty=60% mean=2453.31 nominal=59.91% deviation=-0.09%
+Duty set to  65 %  (level =  650 / 1000)
+Duty set to  70 %  (level =  700 / 1000)
+   samples=4096 interval=89 us actual_time=376.832 ms
+   duty=70% mean=2857.75 nominal=69.79% deviation=-0.21%
+Duty set to  75 %  (level =  750 / 1000)
+Duty set to  80 %  (level =  800 / 1000)
+   samples=4096 interval=89 us actual_time=376.832 ms
+   duty=80% mean=3266.13 nominal=79.76% deviation=-0.24%
+Duty set to  85 %  (level =  850 / 1000)
+Duty set to  90 %  (level =  900 / 1000)
+   samples=4096 interval=89 us actual_time=376.832 ms
+   duty=90% mean=3672.32 nominal=89.68% deviation=-0.32%
+   samples=4096 interval=53 us actual_time=229.376 ms
+   interval=53 us mean=3687.39 estimated=90.05% deviation=0.05%
+   samples=4096 interval=199 us actual_time=827.392 ms
+   interval=199 us mean=3672.21 estimated=89.68% deviation=-0.32%
+Duty set to  95 %  (level =  950 / 1000)
+Duty set to 100 %  (level = 1000 / 1000)
+   samples=4096 interval=89 us actual_time=376.832 ms
+   duty=100% mean=4078.88 nominal=99.61% deviation=-0.39%
+Duty set to   0 %  (level =    0 / 1000)
+   samples=4096 interval=89 us actual_time=376.832 ms
+   duty=0% mean=8.44 nominal=0.21% deviation=0.21%
+Duty set to   5 %  (level =   50 / 1000)
+Duty set to  10 %  (level =  100 / 1000)
+   samples=4096 interval=89 us actual_time=376.832 ms
+   duty=10% mean=414.92 nominal=10.13% deviation=0.13%
+   samples=4096 interval=53 us actual_time=229.376 ms
+   interval=53 us mean=431.79 estimated=10.54% deviation=0.54%
+   samples=4096 interval=199 us actual_time=827.392 ms
+   interval=199 us mean=414.88 estimated=10.13% deviation=0.13%
+Duty set to  15 %  (level =  150 / 1000)
+Duty set to  20 %  (level =  200 / 1000)
+   samples=4096 interval=89 us actual_time=376.832 ms
+   duty=20% mean=822.35 nominal=20.08% deviation=0.08%
+Duty set to  25 %  (level =  250 / 1000)
+Duty set to  30 %  (level =  300 / 1000)
+   samples=4096 interval=89 us actual_time=376.832 ms
+   duty=30% mean=1230.84 nominal=30.06% deviation=0.06%
+Duty set to  35 %  (level =  350 / 1000)
+Duty set to  40 %  (level =  400 / 1000)
+   samples=4096 interval=89 us actual_time=376.832 ms
+   duty=40% mean=1636.17 nominal=39.96% deviation=-0.04%
+Duty set to  45 %  (level =  450 / 1000)
+Duty set to  50 %  (level =  500 / 1000)
+   samples=4096 interval=89 us actual_time=376.832 ms
+   duty=50% mean=2043.86 nominal=49.91% deviation=-0.09%
+   samples=4096 interval=53 us actual_time=229.376 ms
+   interval=53 us mean=2026.84 estimated=49.50% deviation=-0.50%
+   samples=4096 interval=199 us actual_time=827.392 ms
+   interval=199 us mean=2044.72 estimated=49.93% deviation=-0.07%
+Duty set to  55 %  (level =  550 / 1000)
+Duty set to  60 %  (level =  600 / 1000)
+   samples=4096 interval=89 us actual_time=376.832 ms
+   duty=60% mean=2451.07 nominal=59.86% deviation=-0.14%
+Duty set to  65 %  (level =  650 / 1000)
+Duty set to  70 %  (level =  700 / 1000)
+   samples=4096 interval=89 us actual_time=376.832 ms
+   duty=70% mean=2858.41 nominal=69.80% deviation=-0.20%
+Duty set to  75 %  (level =  750 / 1000)
+Duty set to  80 %  (level =  800 / 1000)
+   samples=4096 interval=89 us actual_time=376.832 ms
+   duty=80% mean=3265.11 nominal=79.73% deviation=-0.27%
+Duty set to  85 %  (level =  850 / 1000)
+Duty set to  90 %  (level =  900 / 1000)
+   samples=4096 interval=89 us actual_time=376.832 ms
+   duty=90% mean=3670.39 nominal=89.63% deviation=-0.37%
+   samples=4096 interval=53 us actual_time=229.376 ms
+   interval=53 us mean=3688.32 estimated=90.07% deviation=0.07%
+   samples=4096 interval=199 us actual_time=827.392 ms
+   interval=199 us mean=3671.26 estimated=89.65% deviation=-0.35%
+Duty set to  95 %  (level =  950 / 1000)
+Duty set to 100 %  (level = 1000 / 1000)
+   samples=4096 interval=89 us actual_time=376.832 ms
+   duty=100% mean=4078.75 nominal=99.60% deviation=-0.40%
+Duty set to   0 %  (level =    0 / 1000)
+   samples=4096 interval=89 us actual_time=376.832 ms
+   duty=0% mean=8.41 nominal=0.21% deviation=0.21%
+Duty set to   5 %  (level =   50 / 1000)
+Duty set to  10 %  (level =  100 / 1000)
+   samples=4096 interval=89 us actual_time=376.832 ms
+   duty=10% mean=415.88 nominal=10.16% deviation=0.16%
+   samples=4096 interval=53 us actual_time=229.376 ms
+   interval=53 us mean=430.79 estimated=10.52% deviation=0.52%
+   samples=4096 interval=199 us actual_time=827.392 ms
+   interval=199 us mean=413.92 estimated=10.11% deviation=0.11%
+Duty set to  15 %  (level =  150 / 1000)
+Duty set to  20 %  (level =  200 / 1000)
+   samples=4096 interval=89 us actual_time=376.832 ms
+   duty=20% mean=823.37 nominal=20.11% deviation=0.11%
+Duty set to  25 %  (level =  250 / 1000)
+Duty set to  30 %  (level =  300 / 1000)
+   samples=4096 interval=89 us actual_time=376.832 ms
+   duty=30% mean=1228.84 nominal=30.01% deviation=0.01%
+Duty set to  35 %  (level =  350 / 1000)
+Duty set to  40 %  (level =  400 / 1000)
+   samples=4096 interval=89 us actual_time=376.832 ms
+   duty=40% mean=1635.19 nominal=39.93% deviation=-0.07%
+Duty set to  45 %  (level =  450 / 1000)
+Duty set to  50 %  (level =  500 / 1000)
+   samples=4096 interval=89 us actual_time=376.832 ms
+   duty=50% mean=2043.61 nominal=49.91% deviation=-0.09%
+   samples=4096 interval=53 us actual_time=229.376 ms
+   interval=53 us mean=2030.90 estimated=49.59% deviation=-0.41%
+   samples=4096 interval=199 us actual_time=827.392 ms
+   interval=199 us mean=2043.74 estimated=49.91% deviation=-0.09%
+Duty set to  55 %  (level =  550 / 1000)
+Duty set to  60 %  (level =  600 / 1000)
+   samples=4096 interval=89 us actual_time=376.832 ms
+   duty=60% mean=2449.11 nominal=59.81% deviation=-0.19%
+Duty set to  65 %  (level =  650 / 1000)
+Duty set to  70 %  (level =  700 / 1000)
+   samples=4096 interval=89 us actual_time=376.832 ms
+   duty=70% mean=2857.67 nominal=69.78% deviation=-0.22%
+Duty set to  75 %  (level =  750 / 1000)
+Duty set to  80 %  (level =  800 / 1000)
+   samples=4096 interval=89 us actual_time=376.832 ms
+   duty=80% mean=3264.08 nominal=79.71% deviation=-0.29%
+Duty set to  85 %  (level =  850 / 1000)
+Duty set to  90 %  (level =  900 / 1000)
+   samples=4096 interval=89 us actual_time=376.832 ms
+   duty=90% mean=3671.33 nominal=89.65% deviation=-0.35%
+   samples=4096 interval=53 us actual_time=229.376 ms
+   interval=53 us mean=3688.26 estimated=90.07% deviation=0.07%
+   samples=4096 interval=199 us actual_time=827.392 ms
+   interval=199 us mean=3671.41 estimated=89.66% deviation=-0.34%
+Duty set to  95 %  (level =  950 / 1000)
+Duty set to 100 %  (level = 1000 / 1000)
+   samples=4096 interval=89 us actual_time=376.832 ms
+   duty=100% mean=4078.89 nominal=99.61% deviation=-0.39%
+Duty set to   0 %  (level =    0 / 1000)
+   samples=4096 interval=89 us actual_time=376.832 ms
+   duty=0% mean=8.40 nominal=0.21% deviation=0.21%
+Duty set to   5 %  (level =   50 / 1000)

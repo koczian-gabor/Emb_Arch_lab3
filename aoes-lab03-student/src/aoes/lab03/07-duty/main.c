@@ -11,8 +11,27 @@
 // TODO S (Task 9): average n samples of ADC2, sleeping interval_us after each
 // sample. Return the mean code. Use the interval given in the manual.
 static double capture_mean(int n, unsigned interval_us) {
-#error "TODO S remains: sample ADC2 n times, sleep interval_us after each sample, return the mean"
-    return 0.0;
+    uint64_t sum = 0;
+
+    uint64_t start = time_us_64();
+
+    for (int i = 0; i < n; i++) {
+        adc_select_input(ADC_LOOP_CH);
+        uint16_t sample = adc_read();
+        sum += sample;
+
+        sleep_us(interval_us);
+    }
+
+    uint64_t end = time_us_64();
+
+    double mean = (double)sum / n;
+    double elapsed_ms = (end - start) / 1000.0;
+
+    printf("   samples=%d interval=%u us actual_time=%.3f ms\n",
+           n, interval_us, elapsed_ms);
+
+    return mean;
 }
 
 int main(void) {
@@ -37,16 +56,39 @@ int main(void) {
             // TODO (3): convert duty (a percentage, 0..100) into a compare
             //   level for this slice. wrap is 999, so the period has 1000
             //   steps -> level should run 0..1000 as duty runs 0..100 %.
-#error "TODO (3) remains: convert duty (0..100 %) into a compare level for wrap 999"
-            uint16_t level = 0;
+
+            //#error "TODO (3) remains: convert duty (0..100 %) into a compare level for wrap 999"
+            uint16_t level = (uint16_t)(duty * 10);
 
             pwm_set_chan_level(slice, chan, level);
             printf("Duty set to %3d %%  (level = %4u / 1000)\n", duty, level);
             sleep_ms(500);
-            if (duty % 10 == 0) {             // Task 9 settings: 0, 10, ... 100 %
-                double m = capture_mean(4096, 89);
-                printf("   loopback mean = %.2f   nominal = %.2f %%\n",
-                       m, 100.0 * m / 4095.0);
+            if (duty % 10 == 0) {
+    double m = capture_mean(4096, 89);
+    double estimated = 100.0 * m / 4095.0;
+
+    printf("   duty=%d%% mean=%.2f nominal=%.2f%% deviation=%.2f%%\n",
+           duty, m, estimated, estimated - duty);
+
+    // Compare sampling intervals at 10%, 50% and 90%.
+    if (duty == 10 || duty == 50 || duty == 90) {
+        unsigned intervals[] = {53, 199};
+
+        for (int j = 0; j < 2; j++) {
+            double comparison = capture_mean(4096, intervals[j]);
+            double comparison_duty = 100.0 * comparison / 4095.0;
+
+            printf("   interval=%u us mean=%.2f estimated=%.2f%% deviation=%.2f%%\n",
+                   intervals[j],
+                   comparison,
+                   comparison_duty,
+                   comparison_duty - duty);
+
+
+
+
+                }
+                }
             }
         }
     }
