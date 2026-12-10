@@ -7,6 +7,14 @@
 #define N_RAW      1000
 #define N_OUT      256
 
+//task 5
+#define STEP_SAMPLES 3000
+#define WINDOW_SIZE 64
+
+static uint16_t step_raw[STEP_SAMPLES];
+static float step_filtered[STEP_SAMPLES];
+// end task5
+
 static uint16_t raw_x[N_RAW], raw_y[N_RAW];
 static uint16_t blocks[N_OUT];
 static uint16_t filtered[N_RAW];
@@ -162,6 +170,120 @@ static uint64_t average_blocks(int n, uint16_t *dst, int count) {
     return end - start;
 }
 
+// Task 5
+static void task5_step_response(void) {
+    printf("\n=== Task 5: Sliding mean step response ===\n");
+    printf("Keep joystick still for the first 500 ms.\n");
+    printf("Then move it clearly and hold the new position until capture ends.\n");
+    printf("Capture starts in 3 seconds...\n");
+
+    sleep_ms(3000);
+
+    // Capture the complete raw trace before printing measurements.
+    uint64_t next = time_us_64();
+    uint64_t start = time_us_64();
+
+    for (int i = 0; i < STEP_SAMPLES; i++) {
+        step_raw[i] = read_x();
+
+        if (i + 1 < STEP_SAMPLES) {
+            pace(&next);
+        }
+    }
+
+    uint64_t end = time_us_64();
+    double interval_us = (double)(end - start) / (STEP_SAMPLES - 1);
+
+    // 64-sample causal sliding mean.
+    uint64_t sum = 0;
+
+    for (int i = 0; i < STEP_SAMPLES; i++) {
+        sum += step_raw[i];
+
+        if (i >= WINDOW_SIZE) {
+            sum -= step_raw[i - WINDOW_SIZE];
+        }
+
+        if (i >= WINDOW_SIZE - 1) {
+            step_filtered[i] = (float)sum / WINDOW_SIZE;
+        } else {
+            step_filtered[i] = 0.0f;
+        }
+    }
+
+    // Determine initial and final levels from steady intervals.
+    double initial_sum = 0.0;
+    double final_sum = 0.0;
+
+    for (int i = 0; i < 400; i++) {
+        initial_sum += step_raw[i];
+        final_sum += step_raw[STEP_SAMPLES - 400 + i];
+    }
+
+    double initial = initial_sum / 400.0;
+    double final = final_sum / 400.0;
+
+    double threshold = initial + 0.9 * (final - initial);
+    int rising = final > initial;
+
+    // Find first raw and filtered threshold crossings.
+    int raw_cross = -1;
+    int filtered_cross = -1;
+
+    for (int i = 400; i < STEP_SAMPLES - 400; i++) {
+        if (raw_cross < 0 &&
+            (rising ? step_raw[i] >= threshold :
+                      step_raw[i] <= threshold)) {
+            raw_cross = i;
+        }
+
+        if (filtered_cross < 0 &&
+            (rising ? step_filtered[i] >= threshold :
+                      step_filtered[i] <= threshold)) {
+            filtered_cross = i;
+        }
+    }
+
+    printf("\nInitial level: %.2f counts\n", initial);
+    printf("Final level: %.2f counts\n", final);
+    printf("90%% threshold: %.2f counts\n", threshold);
+    printf("Measured sample interval: %.2f us\n", interval_us);
+    printf("Capture duration: %.3f s\n", (end - start) / 1e6);
+
+    if (raw_cross >= 0 && filtered_cross >= 0) {
+        int lag = filtered_cross - raw_cross;
+
+        printf("Raw crossing: index %d (%.3f ms)\n",
+               raw_cross, raw_cross * interval_us / 1000.0);
+
+        printf("Filtered crossing: index %d (%.3f ms)\n",
+               filtered_cross, filtered_cross * interval_us / 1000.0);
+
+        printf("Lag: %d samples, %.3f ms\n",
+               lag, lag * interval_us / 1000.0);
+    } else {
+        printf("ERROR: threshold crossing not found on both traces.\n");
+    }
+
+    // Export both curves for plotting on the computer.
+    printf("\nTRACE_BEGIN\n");
+    printf("index,time_ms,raw,filtered\n");
+
+    for (int i = 0; i < STEP_SAMPLES; i++) {
+        printf("%d,%.3f,%u,",
+               i, i * interval_us / 1000.0, step_raw[i]);
+
+        if (i >= WINDOW_SIZE - 1) {
+            printf("%.2f\n", step_filtered[i]);
+        } else {
+            printf("nan\n");
+        }
+    }
+
+    printf("TRACE_END\n");
+}
+// End Task 5
+
 /*
 // TODO C (Task 7): y[n] = y[n-1] + alpha * (x[n] - y[n-1]), starting with y[0] = x[0].
 static void ema(const uint16_t *x, uint16_t *y, int n, float alpha) {
@@ -200,6 +322,9 @@ int main(void) {
         printf("   %dx rate = %.1f output samples/s (%d outputs in %.3f s)\n",
                factors[a], N_OUT * 1e6 / us, N_OUT, us / 1e6);
     }
+
+    // Task 5
+    task5_step_response();
 
     /*
     // Task 7: first-order filter on the X capture, after the warm-up.
