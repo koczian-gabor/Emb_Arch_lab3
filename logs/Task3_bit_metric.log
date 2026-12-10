@@ -74,3 +74,171 @@ Histogram:
   19 | # (7)
   20 |  (0)
 done
+=== Lab 3 noise: Tasks 1, 2, 4 and 7 ===
+X channel, samples=1000, min=1875, max=1898, spread=23
+X channel, samples=1000, min=1875, max=1888, spread=13
+X channel, samples=1000, min=1875, max=1888, spread=13
+
+=== X raw ===
+Mean:       1882.27
+Sigma:      2.85
+DC noise bit metric: 10.49 bits (sigma = 2.85 counts)
+For this DC capture, the DC noise bit metric is 10.49, calculated from sigma = 2.85 counts. It is a rest-noise shorthand, not a SINAD-based ENOB.
+Min:        1875
+Max:        1888
+Peak-to-peak: 13
+
+Histogram:
+   0 |  (3)
+   1 | ##### (23)
+   2 |  (0)
+   3 | ############ (57)
+   4 | ############## (67)
+   5 |  (0)
+   6 | ########## (48)
+   7 | ############# (62)
+   8 |  (0)
+   9 | ################## (83)
+  10 | ####################### (105)
+  11 |  (0)
+  12 | ############################# (133)
+  13 | ######################################## (179)
+  14 |  (0)
+  15 | ################################ (147)
+  16 | ############## (63)
+  17 |  (0)
+  18 | ###### (27)
+  19 |  (3)
+  20 |  (0)
+
+=== Y raw ===
+Mean:       1859.24
+Sigma:      2.75
+DC noise bit metric: 10.54 bits (sigma = 2.75 counts)
+For this DC capture, the DC noise bit metric is 10.54, calculated from sigma = 2.75 counts. It is a rest-noise shorthand, not a SINAD-based ENOB.
+Min:        1853
+Max:        1865
+Peak-to-peak: 12
+
+Histogram:
+   0 | ### (17)
+   1 | ######## (42)
+   2 |  (0)
+   3 | ############ (58)
+   4 | ################## (86)
+   5 |  (0)
+   6 | ################ (79)
+   7 |  (0)
+   8 | ################ (77)
+   9 | ###################### (104)
+  10 |  (0)
+  11 | ############################# (137)
+  12 | ######################################## (188)
+  13 |  (0)
+  14 | ############################ (135)
+  15 |  (0)
+  16 | ####### (37)
+  17 | ##### (26)
+  18 |  (0)
+  19 | ## (14)
+  20 |  (0)
+
+=== 1x ===
+Mean:       1882.29
+Sigma:      2.83
+DC noise bit metric: 10.50 bits (sigma = 2.83 counts)
+For this DC capture, the DC noise bit metric is 10.50, calculated from sigma = 2.83 counts. It is a rest-noise shorthand, not a SINAD-based ENOB.
+Min:        1876
+Max:        1888
+Peak-to-peak: 12
+
+Histogram:
+   0 | ######## (9)
+   1 | ########## (11)
+   2 |  (0)
+   3 | ############### (16)
+   4 | ########## (11)
+   5 |  (0)
+   6 | ################## (19)
+   7 |  (0)
+   8 | ######################## (26)
+   9 | ###################### (24)
+  10 |  (0)
+  11 | ################################# (35)
+  12 | #################################### (38)
+  13 |  (0)
+  14 | ######################################## (42)
+  15 |  (0)
+  16 | ################### (20)
+  17 | ### (4)
+  18 |  (0)
+  19 |  (1)
+  20 |  (0)
+   1x rate = 1000.0 output samples/s (256 outputs in 0.256 s)
+
+=== 16x ===
+Mean:       1882.25
+Sigma:      0.81
+DC noise bit metric: 12.30 bits (sigma = 0.81 counts)
+For this DC capture, the DC noise bit metric is 12.30, calculated from sigma = 0.81 counts. It is a rest-noise shorthand, not a SINAD-based ENOB.
+Min:        1880
+Max:        1884
+Peak-to-peak: 4
+
+Histogram:
+   0 | # (4)
+   1 |  (0)
+   2 |  (0)
+   3 |  (0)
+   4 | ############# (38)
+   5 |  (0)
+   6 |  (0)
+   7 |  (0)
+   8 | ######################################## (114)
+   9 |  (0)
+  10 |  (0)
+  11 |  (0)
+  12 | ############################### (90)
+  13 |  (0)
+  14 |  (0)
+  15 |  (0)
+  16 | ### (10)
+  17 |  (0)
+  18 |  (0)
+  19 |  (0)
+  20 |  (0)
+   16x rate = 62.5 output samples/s (256 outputs in 4.096 s)
+
+=== 64x ===
+Mean:       1882.30
+Sigma:      0.48
+DC noise bit metric: 13.05 bits (sigma = 0.48 counts)
+For this DC capture, the DC noise bit metric is 13.05, calculated from sigma = 0.48 counts. It is a rest-noise shorthand, not a SINAD-based ENOB.
+Min:        1881
+Max:        1883
+Peak-to-peak: 2
+
+Histogram:
+   0 |  (3)
+   1 |  (0)
+   2 |  (0)
+   3 |  (0)
+   4 |  (0)
+   5 |  (0)
+   6 |  (0)
+   7 | ######################################## (174)
+   8 |  (0)
+   9 |  (0)
+  10 |  (0)
+  11 |  (0)
+  12 |  (0)
+  13 |  (0)
+  14 | ################## (79)
+  15 |  (0)
+  16 |  (0)
+  17 |  (0)
+  18 |  (0)
+  19 |  (0)
+  20 |  (0)
+   64x rate = 15.6 output samples/s (256 outputs in 16.384 s)
+done

@@ -138,14 +138,31 @@ static void print_stats(const char *tag, const uint16_t *b, int n) {
     }
 }
 
-/*
 // TODO B (Task 4): fill dst with count non-overlapping means of n raw X samples.
 // Take one raw sample per millisecond, using pace(). Return the elapsed time in µs.
 static uint64_t average_blocks(int n, uint16_t *dst, int count) {
-#error "TODO B remains: average n raw samples per output at 1 ms pacing; return the elapsed time"
-    return 0;
+    uint64_t start = time_us_64();
+    uint64_t next = start;
+
+    for (int i = 0; i < count; i++) {
+        uint64_t sum = 0;
+
+        for (int j = 0; j < n; j++) {
+            uint16_t sample = read_x();
+            sum += sample;
+
+            pace(&next);
+        }
+
+        dst[i] = (uint16_t)((sum + n / 2) / n);
+    }
+
+    uint64_t end = time_us_64();
+
+    return end - start;
 }
 
+/*
 // TODO C (Task 7): y[n] = y[n-1] + alpha * (x[n] - y[n-1]), starting with y[0] = x[0].
 static void ema(const uint16_t *x, uint16_t *y, int n, float alpha) {
 #error "TODO C remains: implement the recursive first-order filter"
@@ -173,7 +190,6 @@ int main(void) {
     print_stats("X raw", raw_x, N_RAW);
     print_stats("Y raw", raw_y, N_RAW);
 
-    /*
     // Task 4: averaging factors. Each arm prints its own statistics and rate.
     int factors[3] = {1, 16, 64};
     for (int a = 0; a < 3; a++) {
@@ -184,7 +200,6 @@ int main(void) {
         printf("   %dx rate = %.1f output samples/s (%d outputs in %.3f s)\n",
                factors[a], N_OUT * 1e6 / us, N_OUT, us / 1e6);
     }
-    */
 
     /*
     // Task 7: first-order filter on the X capture, after the warm-up.
